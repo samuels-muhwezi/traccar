@@ -16,15 +16,24 @@ The platform also includes Trackon Web, Trackon Manager, and Trackon Client.
 
 Install JDK 21. Before running these commands, make sure `java -version`
 reports JDK 21; if it reports an older version, set `JAVA_HOME` to your JDK 21
-installation and add `%JAVA_HOME%\bin` to your `PATH`. Then build from the
-repository root and run the server:
+installation and add `%JAVA_HOME%\bin` to your `PATH`. Build from the repository
+root, then switch to the server directory to run it:
 
-```shell
+```powershell
 .\trackon-server\gradlew.bat -p .\trackon-server assemble
-java -jar .\trackon-server\target\tracker-server.jar .\trackon-server\debug.xml
+Set-Location .\trackon-server
+java -jar .\target\tracker-server.jar .\debug.xml
 ```
 
 The server is available on port `8082`.
+
+### WSL
+
+Install JDK 21 inside WSL, then run this from the `trackon-server` directory:
+
+```shell
+java -jar target/tracker-server.jar debug-wsl.xml
+```
 
 ## Features
 
