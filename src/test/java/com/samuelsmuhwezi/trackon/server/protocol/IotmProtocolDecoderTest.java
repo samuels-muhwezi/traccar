@@ -1,9 +1,9 @@
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.handler.codec.mqtt.MqttMessageBuilders;
 import io.netty.handler.codec.mqtt.MqttQoS;
 import org.junit.jupiter.api.Test;
-import org.traccar.ProtocolTest;
+import com.samuelsmuhwezi.trackon.server.ProtocolTest;
 
 public class IotmProtocolDecoderTest extends ProtocolTest {
 

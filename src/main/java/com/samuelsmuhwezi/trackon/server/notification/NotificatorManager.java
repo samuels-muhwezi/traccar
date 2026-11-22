@@ -14,22 +14,22 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.notification;
+package com.samuelsmuhwezi.trackon.server.notification;
 
 import com.google.inject.Injector;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.model.Typed;
-import org.traccar.notificators.Notificator;
-import org.traccar.notificators.NotificatorCommand;
-import org.traccar.notificators.NotificatorFirebase;
-import org.traccar.notificators.NotificatorMail;
-import org.traccar.notificators.NotificatorPushover;
-import org.traccar.notificators.NotificatorSms;
-import org.traccar.notificators.NotificatorTelegram;
-import org.traccar.notificators.NotificatorTraccar;
-import org.traccar.notificators.NotificatorWeb;
-import org.traccar.notificators.NotificatorWhatsapp;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.model.Typed;
+import com.samuelsmuhwezi.trackon.server.notificators.Notificator;
+import com.samuelsmuhwezi.trackon.server.notificators.NotificatorCommand;
+import com.samuelsmuhwezi.trackon.server.notificators.NotificatorFirebase;
+import com.samuelsmuhwezi.trackon.server.notificators.NotificatorMail;
+import com.samuelsmuhwezi.trackon.server.notificators.NotificatorPushover;
+import com.samuelsmuhwezi.trackon.server.notificators.NotificatorSms;
+import com.samuelsmuhwezi.trackon.server.notificators.NotificatorTelegram;
+import com.samuelsmuhwezi.trackon.server.notificators.NotificatorTraccar;
+import com.samuelsmuhwezi.trackon.server.notificators.NotificatorWeb;
+import com.samuelsmuhwezi.trackon.server.notificators.NotificatorWhatsapp;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

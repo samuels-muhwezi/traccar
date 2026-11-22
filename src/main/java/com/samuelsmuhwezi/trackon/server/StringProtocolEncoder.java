@@ -13,9 +13,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
-import org.traccar.model.Command;
+import com.samuelsmuhwezi.trackon.server.model.Command;
 
 public abstract class StringProtocolEncoder extends BaseProtocolEncoder {
 

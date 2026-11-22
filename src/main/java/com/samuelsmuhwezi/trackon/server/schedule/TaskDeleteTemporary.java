@@ -13,15 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.schedule;
+package com.samuelsmuhwezi.trackon.server.schedule;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.model.User;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import java.util.Date;

@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
 import com.google.inject.Injector;
 import io.netty.channel.Channel;
@@ -23,15 +23,15 @@ import io.netty.channel.ChannelInitializer;
 import io.netty.channel.ChannelOutboundHandler;
 import io.netty.channel.ChannelPipeline;
 import io.netty.handler.timeout.IdleStateHandler;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.handler.network.AcknowledgementHandler;
-import org.traccar.handler.network.MainEventHandler;
-import org.traccar.handler.network.NetworkForwarderHandler;
-import org.traccar.handler.network.NetworkMessageHandler;
-import org.traccar.handler.network.OpenChannelHandler;
-import org.traccar.handler.network.RemoteAddressHandler;
-import org.traccar.handler.network.StandardLoggingHandler;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.handler.network.AcknowledgementHandler;
+import com.samuelsmuhwezi.trackon.server.handler.network.MainEventHandler;
+import com.samuelsmuhwezi.trackon.server.handler.network.NetworkForwarderHandler;
+import com.samuelsmuhwezi.trackon.server.handler.network.NetworkMessageHandler;
+import com.samuelsmuhwezi.trackon.server.handler.network.OpenChannelHandler;
+import com.samuelsmuhwezi.trackon.server.handler.network.RemoteAddressHandler;
+import com.samuelsmuhwezi.trackon.server.handler.network.StandardLoggingHandler;
 
 import java.util.Arrays;
 import java.util.HashSet;

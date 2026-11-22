@@ -13,18 +13,18 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
 import com.google.inject.Guice;
 import com.google.inject.Injector;
 import com.google.inject.ProvisionException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.broadcast.BroadcastService;
-import org.traccar.schedule.ScheduleManager;
-import org.traccar.storage.DatabaseModule;
-import org.traccar.web.WebModule;
-import org.traccar.web.WebServer;
+import com.samuelsmuhwezi.trackon.server.broadcast.BroadcastService;
+import com.samuelsmuhwezi.trackon.server.schedule.ScheduleManager;
+import com.samuelsmuhwezi.trackon.server.storage.DatabaseModule;
+import com.samuelsmuhwezi.trackon.server.web.WebModule;
+import com.samuelsmuhwezi.trackon.server.web.WebServer;
 
 import java.io.File;
 import java.lang.management.ManagementFactory;
@@ -88,7 +88,7 @@ public final class Main {
         }
 
         if (args.length > 0 && args[0].startsWith("--")) {
-            WindowsService windowsService = new WindowsService("traccar") {
+            WindowsService windowsService = new WindowsService("trackon") {
                 @Override
                 public void run() {
                     Main.run(configFile);
@@ -96,7 +96,7 @@ public final class Main {
             };
             switch (args[0]) {
                 case "--install":
-                    windowsService.install("traccar", null, null, null, null, configFile);
+                    windowsService.install("trackon", null, null, null, null, configFile);
                     return;
                 case "--uninstall":
                     windowsService.uninstall();

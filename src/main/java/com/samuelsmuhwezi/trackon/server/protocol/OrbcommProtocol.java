@@ -13,15 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.handler.codec.http.HttpObjectAggregator;
 import io.netty.handler.codec.http.HttpRequestEncoder;
 import io.netty.handler.codec.http.HttpResponseDecoder;
-import org.traccar.BaseProtocol;
-import org.traccar.PipelineBuilder;
-import org.traccar.TrackerClient;
-import org.traccar.config.Config;
+import com.samuelsmuhwezi.trackon.server.BaseProtocol;
+import com.samuelsmuhwezi.trackon.server.PipelineBuilder;
+import com.samuelsmuhwezi.trackon.server.TrackerClient;
+import com.samuelsmuhwezi.trackon.server.config.Config;
 
 import jakarta.inject.Inject;
 

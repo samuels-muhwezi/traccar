@@ -1,10 +1,10 @@
-package org.traccar.storage;
+package com.samuelsmuhwezi.trackon.server.storage;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.h2.jdbcx.JdbcDataSource;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.traccar.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Config;
 
 import java.sql.Connection;
 import java.sql.Statement;

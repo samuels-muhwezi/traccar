@@ -1,4 +1,4 @@
-package org.traccar.notification;
+package com.samuelsmuhwezi.trackon.server.notification;
 
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;

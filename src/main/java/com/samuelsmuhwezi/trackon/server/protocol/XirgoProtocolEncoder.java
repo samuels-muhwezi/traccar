@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
-import org.traccar.Protocol;
-import org.traccar.StringProtocolEncoder;
-import org.traccar.model.Command;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.StringProtocolEncoder;
+import com.samuelsmuhwezi.trackon.server.model.Command;
 
 public class XirgoProtocolEncoder extends StringProtocolEncoder {
 

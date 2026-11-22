@@ -13,15 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.forward;
+package com.samuelsmuhwezi.trackon.server.forward;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.Checksum;
-import org.traccar.helper.UnitsConverter;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.Checksum;
+import com.samuelsmuhwezi.trackon.server.helper.UnitsConverter;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 import java.io.IOException;
 import java.net.DatagramPacket;

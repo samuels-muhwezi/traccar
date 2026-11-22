@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.mail;
+package com.samuelsmuhwezi.trackon.server.mail;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.model.User;
+import com.samuelsmuhwezi.trackon.server.model.User;
 
 import jakarta.mail.MessagingException;
 import jakarta.mail.internet.MimeBodyPart;

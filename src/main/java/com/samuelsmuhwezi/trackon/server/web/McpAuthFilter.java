@@ -13,9 +13,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.web;
+package com.samuelsmuhwezi.trackon.server.web;
 
-import org.traccar.api.security.LoginService;
+import com.samuelsmuhwezi.trackon.server.api.security.LoginService;
 
 import jakarta.servlet.Filter;
 import jakarta.servlet.FilterChain;

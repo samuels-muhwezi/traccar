@@ -14,14 +14,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.mail;
+package com.samuelsmuhwezi.trackon.server.mail;
 
-import org.traccar.config.Config;
-import org.traccar.config.ConfigKey;
-import org.traccar.config.Keys;
-import org.traccar.database.StatisticsManager;
-import org.traccar.model.User;
-import org.traccar.notification.PropertiesProvider;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.ConfigKey;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.database.StatisticsManager;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.notification.PropertiesProvider;
 
 import jakarta.mail.BodyPart;
 import jakarta.mail.Message;

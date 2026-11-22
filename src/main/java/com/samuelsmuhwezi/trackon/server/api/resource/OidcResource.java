@@ -13,18 +13,18 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
 import com.nimbusds.jose.JOSEException;
-import org.traccar.api.BaseResource;
-import org.traccar.api.security.OidcSessionManager;
-import org.traccar.api.security.OidcSessionManager.AuthorizationCode;
-import org.traccar.api.signature.TokenManager;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.DataConverter;
-import org.traccar.model.User;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.api.BaseResource;
+import com.samuelsmuhwezi.trackon.server.api.security.OidcSessionManager;
+import com.samuelsmuhwezi.trackon.server.api.security.OidcSessionManager.AuthorizationCode;
+import com.samuelsmuhwezi.trackon.server.api.signature.TokenManager;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.DataConverter;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.annotation.security.PermitAll;
 import jakarta.inject.Inject;

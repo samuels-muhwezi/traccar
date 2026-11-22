@@ -1,6 +1,6 @@
 syntax = "proto2";
 
-package org.traccar.protobuf.maxpb;
+package com.samuelsmuhwezi.trackon.server.protobuf.maxpb;
 
 message Ack {
     optional uint64 deviceID = 1;

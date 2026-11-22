@@ -13,14 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
 import io.netty.buffer.ByteBuf;
 import org.glassfish.jersey.server.CloseableService;
-import org.traccar.api.BaseResource;
-import org.traccar.media.VideoStreamManager;
-import org.traccar.model.Device;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.api.BaseResource;
+import com.samuelsmuhwezi.trackon.server.media.VideoStreamManager;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.GET;

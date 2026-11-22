@@ -1,4 +1,4 @@
-package org.traccar.model;
+package com.samuelsmuhwezi.trackon.server.model;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;

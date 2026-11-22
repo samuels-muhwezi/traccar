@@ -13,22 +13,22 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.helper.model;
+package com.samuelsmuhwezi.trackon.server.helper.model;
 
-import org.traccar.api.security.PermissionsService;
-import org.traccar.config.Config;
-import org.traccar.config.ConfigKey;
-import org.traccar.config.KeyType;
-import org.traccar.config.Keys;
-import org.traccar.model.Device;
-import org.traccar.model.Group;
-import org.traccar.model.Server;
-import org.traccar.session.cache.CacheManager;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.api.security.PermissionsService;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.ConfigKey;
+import com.samuelsmuhwezi.trackon.server.config.KeyType;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Group;
+import com.samuelsmuhwezi.trackon.server.model.Server;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 public final class AttributeUtil {
 

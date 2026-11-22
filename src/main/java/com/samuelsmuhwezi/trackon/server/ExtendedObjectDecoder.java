@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.ByteBufUtil;
@@ -21,11 +21,11 @@ import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelInboundHandlerAdapter;
 import io.netty.util.ReferenceCountUtil;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.handler.network.AcknowledgementHandler;
-import org.traccar.helper.DataConverter;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.handler.network.AcknowledgementHandler;
+import com.samuelsmuhwezi.trackon.server.helper.DataConverter;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 import jakarta.inject.Inject;
 import java.net.SocketAddress;

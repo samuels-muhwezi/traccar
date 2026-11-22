@@ -14,10 +14,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.reports.common;
+package com.samuelsmuhwezi.trackon.server.reports.common;
 
-import org.traccar.config.Keys;
-import org.traccar.helper.model.AttributeUtil;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.model.AttributeUtil;
 
 public class TripsConfig {
 

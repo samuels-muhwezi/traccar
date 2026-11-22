@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.forward;
+package com.samuelsmuhwezi.trackon.server.forward;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
-import org.traccar.model.Device;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public class PositionData {

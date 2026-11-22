@@ -13,16 +13,16 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.ByteBufUtil;
 import io.netty.handler.codec.mqtt.MqttPublishMessage;
-import org.traccar.BaseMqttProtocolDecoder;
-import org.traccar.Protocol;
-import org.traccar.helper.UnitsConverter;
-import org.traccar.model.Position;
-import org.traccar.session.DeviceSession;
+import com.samuelsmuhwezi.trackon.server.BaseMqttProtocolDecoder;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.helper.UnitsConverter;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.DeviceSession;
 
 import java.nio.charset.StandardCharsets;
 import java.util.Date;

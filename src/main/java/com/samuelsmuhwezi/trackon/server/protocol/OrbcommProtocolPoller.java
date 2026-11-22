@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
@@ -23,10 +23,10 @@ import io.netty.handler.codec.http.HttpMethod;
 import io.netty.handler.codec.http.HttpRequest;
 import io.netty.handler.codec.http.HttpVersion;
 import io.netty.handler.codec.http.QueryStringEncoder;
-import org.traccar.BaseProtocolPoller;
-import org.traccar.Protocol;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
+import com.samuelsmuhwezi.trackon.server.BaseProtocolPoller;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
 
 import java.net.SocketAddress;
 import java.time.ZoneOffset;

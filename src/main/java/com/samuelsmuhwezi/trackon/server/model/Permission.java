@@ -14,12 +14,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.model;
+package com.samuelsmuhwezi.trackon.server.model;
 
 import com.fasterxml.jackson.annotation.JsonAnyGetter;
 import com.fasterxml.jackson.annotation.JsonAnySetter;
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import org.traccar.storage.QueryIgnore;
+import com.samuelsmuhwezi.trackon.server.storage.QueryIgnore;
 
 import java.beans.Introspector;
 import java.util.LinkedHashMap;

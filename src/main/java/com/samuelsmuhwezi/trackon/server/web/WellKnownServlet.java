@@ -13,12 +13,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.web;
+package com.samuelsmuhwezi.trackon.server.web;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.traccar.api.security.OidcSessionManager;
-import org.traccar.config.Config;
-import org.traccar.helper.WebHelper;
+import com.samuelsmuhwezi.trackon.server.api.security.OidcSessionManager;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.helper.WebHelper;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

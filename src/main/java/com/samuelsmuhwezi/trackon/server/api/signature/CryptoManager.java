@@ -13,12 +13,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.signature;
+package com.samuelsmuhwezi.trackon.server.api.signature;
 
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

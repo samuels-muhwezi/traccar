@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.model;
+package com.samuelsmuhwezi.trackon.server.model;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
 
 import java.util.Objects;
 

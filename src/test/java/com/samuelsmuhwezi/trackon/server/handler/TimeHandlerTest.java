@@ -1,4 +1,4 @@
-package org.traccar.handler;
+package com.samuelsmuhwezi.trackon.server.handler;
 
 import org.junit.jupiter.api.Test;
 

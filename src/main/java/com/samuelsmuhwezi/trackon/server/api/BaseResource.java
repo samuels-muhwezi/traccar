@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api;
+package com.samuelsmuhwezi.trackon.server.api;
 
-import org.traccar.api.security.PermissionsService;
-import org.traccar.api.security.UserPrincipal;
-import org.traccar.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.api.security.PermissionsService;
+import com.samuelsmuhwezi.trackon.server.api.security.UserPrincipal;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.core.Context;

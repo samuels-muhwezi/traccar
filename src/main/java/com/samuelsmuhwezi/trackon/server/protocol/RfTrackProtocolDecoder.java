@@ -13,21 +13,21 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
 import io.netty.handler.codec.http.FullHttpRequest;
 import io.netty.handler.codec.http.HttpResponseStatus;
 import io.netty.handler.codec.http.QueryStringDecoder;
-import org.traccar.BaseHttpProtocolDecoder;
-import org.traccar.Protocol;
-import org.traccar.model.CellTower;
-import org.traccar.model.Command;
-import org.traccar.model.Network;
-import org.traccar.model.Position;
-import org.traccar.model.WifiAccessPoint;
-import org.traccar.session.DeviceSession;
+import com.samuelsmuhwezi.trackon.server.BaseHttpProtocolDecoder;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.model.CellTower;
+import com.samuelsmuhwezi.trackon.server.model.Command;
+import com.samuelsmuhwezi.trackon.server.model.Network;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.WifiAccessPoint;
+import com.samuelsmuhwezi.trackon.server.session.DeviceSession;
 
 import jakarta.json.Json;
 import jakarta.json.JsonArray;

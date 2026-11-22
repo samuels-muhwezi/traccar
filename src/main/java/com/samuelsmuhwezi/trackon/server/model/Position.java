@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.model;
+package com.samuelsmuhwezi.trackon.server.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import org.traccar.storage.QueryIgnore;
-import org.traccar.storage.StorageName;
+import com.samuelsmuhwezi.trackon.server.storage.QueryIgnore;
+import com.samuelsmuhwezi.trackon.server.storage.StorageName;
 
 import java.util.Date;
 import java.util.List;

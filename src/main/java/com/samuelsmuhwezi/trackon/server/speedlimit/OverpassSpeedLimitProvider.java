@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.speedlimit;
+package com.samuelsmuhwezi.trackon.server.speedlimit;
 
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.UnitsConverter;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.UnitsConverter;
 
 import jakarta.json.JsonArray;
 import jakarta.json.JsonObject;

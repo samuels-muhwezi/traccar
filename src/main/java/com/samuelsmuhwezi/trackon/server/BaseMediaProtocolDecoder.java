@@ -13,12 +13,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
 import io.netty.channel.Channel;
-import org.traccar.database.DeviceLookupService;
-import org.traccar.model.Device;
-import org.traccar.session.DeviceSession;
+import com.samuelsmuhwezi.trackon.server.database.DeviceLookupService;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.session.DeviceSession;
 
 import jakarta.inject.Inject;
 import java.net.SocketAddress;

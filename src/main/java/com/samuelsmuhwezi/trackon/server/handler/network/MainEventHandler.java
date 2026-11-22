@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler.network;
+package com.samuelsmuhwezi.trackon.server.handler.network;
 
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandler;
@@ -24,12 +24,12 @@ import io.netty.handler.codec.http.HttpRequestDecoder;
 import io.netty.handler.timeout.IdleStateEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.BasePipelineFactory;
-import org.traccar.BaseProtocolDecoder;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.NetworkUtil;
-import org.traccar.session.ConnectionManager;
+import com.samuelsmuhwezi.trackon.server.BasePipelineFactory;
+import com.samuelsmuhwezi.trackon.server.BaseProtocolDecoder;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.NetworkUtil;
+import com.samuelsmuhwezi.trackon.server.session.ConnectionManager;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

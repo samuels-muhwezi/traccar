@@ -13,14 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
 import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
 import io.netty.handler.codec.string.StringEncoder;
-import org.traccar.helper.DataConverter;
-import org.traccar.model.Command;
-import org.traccar.sms.SmsManager;
+import com.samuelsmuhwezi.trackon.server.helper.DataConverter;
+import com.samuelsmuhwezi.trackon.server.model.Command;
+import com.samuelsmuhwezi.trackon.server.sms.SmsManager;
 
 import jakarta.annotation.Nullable;
 import jakarta.inject.Inject;

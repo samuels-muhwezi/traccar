@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.security;
+package com.samuelsmuhwezi.trackon.server.api.security;
 
 import jakarta.ws.rs.core.SecurityContext;
 import java.security.Principal;

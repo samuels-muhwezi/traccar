@@ -168,9 +168,10 @@ tasks.register('copyDependencies', Copy) {
 assemble.dependsOn(copyDependencies)
 
 jar {
+    archiveFileName = "tracker-server.jar"
     manifest {
         attributes(
-                "Main-Class": "org.traccar.Main",
+                "Main-Class": "com.samuelsmuhwezi.trackon.server.Main",
                 "Implementation-Version": "6.17.0",
                 "Class-Path": configurations.runtimeClasspath.files.collect { "lib/$it.name" }.join(" "))
     }

@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.helper;
+package com.samuelsmuhwezi.trackon.server.helper;
 
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.model.Pair;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.model.Pair;
 
 import java.io.BufferedWriter;
 import java.io.File;
@@ -50,7 +50,7 @@ public final class Log {
 
     private Log() {}
 
-    private static final String STACK_PACKAGE = "org.traccar";
+    private static final String STACK_PACKAGE = "com.samuelsmuhwezi.trackon.server";
     private static final int STACK_LIMIT = 4;
 
     private static class RollingFileHandler extends Handler {

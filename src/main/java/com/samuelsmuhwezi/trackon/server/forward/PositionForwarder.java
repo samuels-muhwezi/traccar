@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.forward;
+package com.samuelsmuhwezi.trackon.server.forward;
 
 import java.util.concurrent.CompletableFuture;
 

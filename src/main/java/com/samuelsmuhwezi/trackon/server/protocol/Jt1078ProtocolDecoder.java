@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.CompositeByteBuf;
@@ -21,12 +21,12 @@ import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandlerContext;
 import io.netty.handler.codec.TooLongFrameException;
-import org.traccar.BaseMediaProtocolDecoder;
-import org.traccar.Protocol;
-import org.traccar.helper.BitUtil;
-import org.traccar.media.VideoStreamManager;
-import org.traccar.model.Pair;
-import org.traccar.session.DeviceSession;
+import com.samuelsmuhwezi.trackon.server.BaseMediaProtocolDecoder;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.helper.BitUtil;
+import com.samuelsmuhwezi.trackon.server.media.VideoStreamManager;
+import com.samuelsmuhwezi.trackon.server.model.Pair;
+import com.samuelsmuhwezi.trackon.server.session.DeviceSession;
 
 import jakarta.inject.Inject;
 import java.net.SocketAddress;

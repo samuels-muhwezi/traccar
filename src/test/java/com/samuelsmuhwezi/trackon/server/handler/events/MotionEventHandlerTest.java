@@ -1,12 +1,12 @@
-package org.traccar.handler.events;
+package com.samuelsmuhwezi.trackon.server.handler.events;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.BaseTest;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
-import org.traccar.reports.common.TripsConfig;
-import org.traccar.session.state.MotionProcessor;
-import org.traccar.session.state.MotionState;
+import com.samuelsmuhwezi.trackon.server.BaseTest;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.reports.common.TripsConfig;
+import com.samuelsmuhwezi.trackon.server.session.state.MotionProcessor;
+import com.samuelsmuhwezi.trackon.server.session.state.MotionState;
 
 import java.text.DateFormat;
 import java.text.ParseException;

@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.schedule;
+package com.samuelsmuhwezi.trackon.server.schedule;
 
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.session.ConnectionManager;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.session.ConnectionManager;
 
 import jakarta.inject.Inject;
 import java.util.concurrent.ScheduledExecutorService;

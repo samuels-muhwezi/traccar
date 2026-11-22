@@ -13,19 +13,19 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.schedule;
+package com.samuelsmuhwezi.trackon.server.schedule;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.database.NotificationManager;
-import org.traccar.model.Device;
-import org.traccar.model.Event;
-import org.traccar.model.Group;
-import org.traccar.model.Position;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.database.NotificationManager;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Group;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import java.util.HashMap;

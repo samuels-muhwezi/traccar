@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.geocoder;
+package com.samuelsmuhwezi.trackon.server.geocoder;
 
 import com.google.openlocationcode.OpenLocationCode;
-import org.traccar.database.StatisticsManager;
+import com.samuelsmuhwezi.trackon.server.database.StatisticsManager;
 
 public class PlusCodesGeocoder implements Geocoder {
 

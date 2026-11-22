@@ -14,10 +14,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
-import org.traccar.api.ExtendedObjectResource;
-import org.traccar.model.Maintenance;
+import com.samuelsmuhwezi.trackon.server.api.ExtendedObjectResource;
+import com.samuelsmuhwezi.trackon.server.model.Maintenance;
 
 import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.Path;

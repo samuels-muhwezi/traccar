@@ -1,4 +1,4 @@
-package org.traccar.config;
+package com.samuelsmuhwezi.trackon.server.config;
 
 import org.junit.jupiter.api.Test;
 

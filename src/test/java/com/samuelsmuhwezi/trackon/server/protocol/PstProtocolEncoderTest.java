@@ -1,8 +1,8 @@
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.ProtocolTest;
-import org.traccar.model.Command;
+import com.samuelsmuhwezi.trackon.server.ProtocolTest;
+import com.samuelsmuhwezi.trackon.server.model.Command;
 
 public class PstProtocolEncoderTest extends ProtocolTest {
 

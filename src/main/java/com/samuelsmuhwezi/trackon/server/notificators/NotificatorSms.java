@@ -14,15 +14,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.notificators;
+package com.samuelsmuhwezi.trackon.server.notificators;
 
-import org.traccar.database.StatisticsManager;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
-import org.traccar.model.User;
-import org.traccar.notification.NotificationFormatter;
-import org.traccar.notification.NotificationMessage;
-import org.traccar.sms.SmsManager;
+import com.samuelsmuhwezi.trackon.server.database.StatisticsManager;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.notification.NotificationFormatter;
+import com.samuelsmuhwezi.trackon.server.notification.NotificationMessage;
+import com.samuelsmuhwezi.trackon.server.sms.SmsManager;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

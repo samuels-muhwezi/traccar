@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.storage;
+package com.samuelsmuhwezi.trackon.server.storage;
 
 import com.google.inject.AbstractModule;
 import com.google.inject.Provides;
@@ -27,8 +27,8 @@ import liquibase.exception.LiquibaseException;
 import liquibase.exception.LockException;
 import liquibase.resource.DirectoryResourceAccessor;
 import liquibase.resource.ResourceAccessor;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
 
 import jakarta.inject.Singleton;
 import java.io.File;

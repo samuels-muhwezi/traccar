@@ -13,18 +13,18 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
-import org.traccar.api.BaseResource;
-import org.traccar.model.Device;
-import org.traccar.model.Position;
-import org.traccar.model.Statistics;
-import org.traccar.model.User;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Order;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.api.BaseResource;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.Statistics;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Order;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.GET;

@@ -13,14 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.channel.Channel;
-import org.traccar.BaseProtocolDecoder;
-import org.traccar.NetworkMessage;
-import org.traccar.Protocol;
-import org.traccar.helper.Checksum;
-import org.traccar.session.DeviceSession;
+import com.samuelsmuhwezi.trackon.server.BaseProtocolDecoder;
+import com.samuelsmuhwezi.trackon.server.NetworkMessage;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.helper.Checksum;
+import com.samuelsmuhwezi.trackon.server.session.DeviceSession;
 
 import java.net.SocketAddress;
 

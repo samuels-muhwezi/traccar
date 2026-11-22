@@ -13,12 +13,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.session.state;
+package com.samuelsmuhwezi.trackon.server.session.state;
 
-import org.traccar.helper.DistanceCalculator;
-import org.traccar.model.CompactPosition;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.helper.DistanceCalculator;
+import com.samuelsmuhwezi.trackon.server.model.CompactPosition;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 import java.util.ArrayList;
 import java.util.Deque;

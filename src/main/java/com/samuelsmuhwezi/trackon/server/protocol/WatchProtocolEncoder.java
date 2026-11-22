@@ -13,15 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
-import org.traccar.Protocol;
-import org.traccar.StringProtocolEncoder;
-import org.traccar.helper.DataConverter;
-import org.traccar.model.Command;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.StringProtocolEncoder;
+import com.samuelsmuhwezi.trackon.server.helper.DataConverter;
+import com.samuelsmuhwezi.trackon.server.model.Command;
 
 import java.nio.charset.StandardCharsets;
 import java.text.DecimalFormat;

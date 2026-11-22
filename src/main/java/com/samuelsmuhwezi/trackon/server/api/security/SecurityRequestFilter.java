@@ -13,13 +13,13 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.security;
+package com.samuelsmuhwezi.trackon.server.api.security;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.database.StatisticsManager;
-import org.traccar.model.User;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.database.StatisticsManager;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.annotation.security.PermitAll;
 import jakarta.inject.Inject;

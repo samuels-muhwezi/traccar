@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.session.state;
+package com.samuelsmuhwezi.trackon.server.session.state;
 
-import org.traccar.model.Event;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 public final class OverspeedProcessor {
 

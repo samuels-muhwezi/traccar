@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.web;
+package com.samuelsmuhwezi.trackon.server.web;
 
 import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.jersey.inject.hk2.Hk2InjectionManagerFactory;
@@ -21,7 +21,7 @@ import org.glassfish.jersey.internal.inject.InjectionManager;
 import org.glassfish.jersey.internal.inject.InjectionManagerFactory;
 import org.jvnet.hk2.guice.bridge.api.GuiceBridge;
 import org.jvnet.hk2.guice.bridge.api.GuiceIntoHK2Bridge;
-import org.traccar.Main;
+import com.samuelsmuhwezi.trackon.server.Main;
 
 import jakarta.annotation.Priority;
 import jakarta.ws.rs.core.Configuration;

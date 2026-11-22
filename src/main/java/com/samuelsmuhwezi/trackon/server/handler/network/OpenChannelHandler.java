@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler.network;
+package com.samuelsmuhwezi.trackon.server.handler.network;
 
 import io.netty.channel.ChannelDuplexHandler;
 import io.netty.channel.ChannelHandlerContext;
-import org.traccar.TrackerConnector;
+import com.samuelsmuhwezi.trackon.server.TrackerConnector;
 
 public class OpenChannelHandler extends ChannelDuplexHandler {
 

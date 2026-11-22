@@ -13,12 +13,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.schedule;
+package com.samuelsmuhwezi.trackon.server.schedule;
 
-import org.traccar.broadcast.BroadcastService;
-import org.traccar.helper.model.DeviceUtil;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.broadcast.BroadcastService;
+import com.samuelsmuhwezi.trackon.server.helper.model.DeviceUtil;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.inject.Inject;
 import java.util.concurrent.ScheduledExecutorService;

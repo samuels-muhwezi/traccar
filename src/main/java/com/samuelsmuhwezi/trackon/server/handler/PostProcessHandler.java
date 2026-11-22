@@ -13,15 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler;
+package com.samuelsmuhwezi.trackon.server.handler;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.database.DeviceUpdateManager;
-import org.traccar.model.Position;
-import org.traccar.session.ConnectionManager;
-import org.traccar.session.cache.CacheManager;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.database.DeviceUpdateManager;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.ConnectionManager;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.inject.Inject;
 import java.util.Map;

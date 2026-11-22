@@ -16,11 +16,11 @@ then
     mv -f /opt/traccar/conf/traccar.xml.saved /opt/traccar/conf/traccar.xml
 fi
 
-mv /opt/traccar/traccar.service /etc/systemd/system
-chmod 664 /etc/systemd/system/traccar.service
+mv /opt/traccar/trackon.service /etc/systemd/system
+chmod 664 /etc/systemd/system/trackon.service
 
 systemctl daemon-reload
-systemctl enable traccar.service
+systemctl enable trackon.service
 
 rm /opt/traccar/setup.sh
 rm -r ../out

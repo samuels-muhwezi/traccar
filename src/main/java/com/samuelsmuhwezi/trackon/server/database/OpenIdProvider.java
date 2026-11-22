@@ -14,7 +14,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.database;
+package com.samuelsmuhwezi.trackon.server.database;
 
 import com.google.inject.Inject;
 import com.nimbusds.oauth2.sdk.AuthorizationCode;
@@ -43,14 +43,14 @@ import com.nimbusds.openid.connect.sdk.UserInfoRequest;
 import com.nimbusds.openid.connect.sdk.UserInfoResponse;
 import com.nimbusds.openid.connect.sdk.claims.UserInfo;
 import com.nimbusds.openid.connect.sdk.op.OIDCProviderMetadata;
-import org.traccar.api.security.LoginService;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.LogAction;
-import org.traccar.helper.SessionHelper;
-import org.traccar.helper.WebHelper;
-import org.traccar.model.User;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.api.security.LoginService;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.LogAction;
+import com.samuelsmuhwezi.trackon.server.helper.SessionHelper;
+import com.samuelsmuhwezi.trackon.server.helper.WebHelper;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.servlet.http.HttpServletRequest;
 import java.io.IOException;
@@ -157,7 +157,7 @@ public class OpenIdProvider {
         URI redirectUri;
         if (redirectUriOverride != null) {
             redirectUri = URI.create(redirectUriOverride);
-            if (!"org.traccar.manager".equals(redirectUri.getScheme())) {
+            if (!"com.samuelsmuhwezi.trackon.server.manager".equals(redirectUri.getScheme())) {
                 throw new GeneralSecurityException("Invalid redirect URI");
             }
         } else {

@@ -14,19 +14,19 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.helper;
+package com.samuelsmuhwezi.trackon.server.helper;
 
 import org.apache.commons.lang3.StringUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.model.Action;
-import org.traccar.model.BaseModel;
-import org.traccar.model.Device;
-import org.traccar.model.Group;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.model.Action;
+import com.samuelsmuhwezi.trackon.server.model.BaseModel;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Group;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;

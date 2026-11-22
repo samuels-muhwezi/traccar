@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import com.fasterxml.jackson.databind.util.ByteBufferBackedInputStream;
 import io.netty.buffer.ByteBuf;
@@ -26,14 +26,14 @@ import io.netty.handler.codec.http.FullHttpResponse;
 import io.netty.handler.codec.http.HttpHeaderNames;
 import io.netty.handler.codec.http.HttpResponseStatus;
 import io.netty.handler.codec.http.HttpVersion;
-import org.traccar.BaseHttpProtocolDecoder;
-import org.traccar.NetworkMessage;
-import org.traccar.Protocol;
-import org.traccar.helper.BitUtil;
-import org.traccar.helper.DataConverter;
-import org.traccar.helper.UnitsConverter;
-import org.traccar.model.Position;
-import org.traccar.session.DeviceSession;
+import com.samuelsmuhwezi.trackon.server.BaseHttpProtocolDecoder;
+import com.samuelsmuhwezi.trackon.server.NetworkMessage;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.helper.BitUtil;
+import com.samuelsmuhwezi.trackon.server.helper.DataConverter;
+import com.samuelsmuhwezi.trackon.server.helper.UnitsConverter;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.DeviceSession;
 import org.w3c.dom.Document;
 import org.w3c.dom.Element;
 import org.w3c.dom.Node;

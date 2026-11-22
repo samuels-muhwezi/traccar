@@ -13,12 +13,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.schedule;
+package com.samuelsmuhwezi.trackon.server.schedule;
 
 import com.google.inject.Injector;
-import org.traccar.LifecycleObject;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
+import com.samuelsmuhwezi.trackon.server.LifecycleObject;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

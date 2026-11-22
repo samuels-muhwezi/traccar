@@ -13,14 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.web;
+package com.samuelsmuhwezi.trackon.server.web;
 
 import org.glassfish.jersey.internal.MapPropertiesDelegate;
 import org.glassfish.jersey.server.ApplicationHandler;
 import org.glassfish.jersey.server.ContainerRequest;
 import org.glassfish.jersey.server.ContainerResponse;
 import org.glassfish.jersey.server.ResourceConfig;
-import org.traccar.api.ApiResourceConfig;
+import com.samuelsmuhwezi.trackon.server.api.ApiResourceConfig;
 
 import jakarta.inject.Singleton;
 import jakarta.ws.rs.core.HttpHeaders;

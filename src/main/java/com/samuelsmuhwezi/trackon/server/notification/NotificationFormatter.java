@@ -14,21 +14,21 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.notification;
+package com.samuelsmuhwezi.trackon.server.notification;
 
 import org.apache.velocity.VelocityContext;
-import org.traccar.database.LocaleManager;
-import org.traccar.helper.model.UserUtil;
-import org.traccar.model.Device;
-import org.traccar.model.Driver;
-import org.traccar.model.Event;
-import org.traccar.model.Geofence;
-import org.traccar.model.Maintenance;
-import org.traccar.model.Notification;
-import org.traccar.model.Position;
-import org.traccar.model.Server;
-import org.traccar.model.User;
-import org.traccar.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.database.LocaleManager;
+import com.samuelsmuhwezi.trackon.server.helper.model.UserUtil;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Driver;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Geofence;
+import com.samuelsmuhwezi.trackon.server.model.Maintenance;
+import com.samuelsmuhwezi.trackon.server.model.Notification;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.Server;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

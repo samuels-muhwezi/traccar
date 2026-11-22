@@ -13,24 +13,24 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
-import org.traccar.api.BaseResource;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.model.PositionUtil;
-import org.traccar.model.Device;
-import org.traccar.model.Geofence;
-import org.traccar.model.Position;
-import org.traccar.model.User;
-import org.traccar.model.UserRestrictions;
-import org.traccar.reports.CsvExportProvider;
-import org.traccar.reports.GpxExportProvider;
-import org.traccar.reports.KmlExportProvider;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.api.BaseResource;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.model.PositionUtil;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Geofence;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.model.UserRestrictions;
+import com.samuelsmuhwezi.trackon.server.reports.CsvExportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.GpxExportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.KmlExportProvider;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.Consumes;

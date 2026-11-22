@@ -13,24 +13,24 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
-import org.traccar.api.BaseObjectResource;
-import org.traccar.database.DeviceUpdateManager;
-import org.traccar.database.MediaManager;
-import org.traccar.helper.LogAction;
-import org.traccar.model.Device;
-import org.traccar.model.DeviceAccumulators;
-import org.traccar.model.LinkedDevice;
-import org.traccar.model.Position;
-import org.traccar.model.User;
-import org.traccar.session.ConnectionManager;
-import org.traccar.session.cache.CacheManager;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Order;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.api.BaseObjectResource;
+import com.samuelsmuhwezi.trackon.server.database.DeviceUpdateManager;
+import com.samuelsmuhwezi.trackon.server.database.MediaManager;
+import com.samuelsmuhwezi.trackon.server.helper.LogAction;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.DeviceAccumulators;
+import com.samuelsmuhwezi.trackon.server.model.LinkedDevice;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.session.ConnectionManager;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Order;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;

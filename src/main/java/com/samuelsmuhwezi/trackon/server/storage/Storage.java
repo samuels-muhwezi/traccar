@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.storage;
+package com.samuelsmuhwezi.trackon.server.storage;
 
-import org.traccar.model.BaseModel;
-import org.traccar.model.Permission;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.model.BaseModel;
+import com.samuelsmuhwezi.trackon.server.model.Permission;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import java.util.ArrayList;
 import java.util.List;

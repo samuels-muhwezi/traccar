@@ -1,4 +1,4 @@
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.ByteBufUtil;
@@ -14,12 +14,12 @@ import io.netty.handler.codec.http.HttpResponseStatus;
 import io.netty.handler.codec.http.HttpVersion;
 import io.netty.util.ReferenceCounted;
 import org.junit.jupiter.api.AfterEach;
-import org.traccar.helper.DataConverter;
-import org.traccar.model.CellTower;
-import org.traccar.model.Command;
-import org.traccar.model.Network;
-import org.traccar.model.Position;
-import org.traccar.model.WifiAccessPoint;
+import com.samuelsmuhwezi.trackon.server.helper.DataConverter;
+import com.samuelsmuhwezi.trackon.server.model.CellTower;
+import com.samuelsmuhwezi.trackon.server.model.Command;
+import com.samuelsmuhwezi.trackon.server.model.Network;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.WifiAccessPoint;
 
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;

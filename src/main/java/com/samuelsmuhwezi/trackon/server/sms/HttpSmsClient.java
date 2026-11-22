@@ -14,15 +14,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.sms;
+package com.samuelsmuhwezi.trackon.server.sms;
 
 import com.fasterxml.jackson.core.io.JsonStringEncoder;
 import org.apache.commons.text.StringEscapeUtils;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.DataConverter;
-import org.traccar.helper.WebHelper;
-import org.traccar.notification.MessageException;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.DataConverter;
+import com.samuelsmuhwezi.trackon.server.helper.WebHelper;
+import com.samuelsmuhwezi.trackon.server.notification.MessageException;
 
 import jakarta.ws.rs.client.Client;
 import jakarta.ws.rs.client.Entity;

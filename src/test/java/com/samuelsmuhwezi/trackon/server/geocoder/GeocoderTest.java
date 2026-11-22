@@ -1,4 +1,4 @@
-package org.traccar.geocoder;
+package com.samuelsmuhwezi.trackon.server.geocoder;
 
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;

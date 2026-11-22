@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler.events;
+package com.samuelsmuhwezi.trackon.server.handler.events;
 
-import org.traccar.model.Position;
-import org.traccar.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 
 public abstract class BasePositionEventHandler extends BaseEventHandler {
 

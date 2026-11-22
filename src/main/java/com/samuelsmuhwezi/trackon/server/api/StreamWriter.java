@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api;
+package com.samuelsmuhwezi.trackon.server.api;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 

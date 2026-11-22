@@ -13,18 +13,18 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api;
+package com.samuelsmuhwezi.trackon.server.api;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.eclipse.jetty.ee10.websocket.server.JettyWebSocketServlet;
 import org.eclipse.jetty.ee10.websocket.server.JettyWebSocketServletFactory;
-import org.traccar.api.security.LoginResult;
-import org.traccar.api.security.LoginService;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.session.ConnectionManager;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.api.security.LoginResult;
+import com.samuelsmuhwezi.trackon.server.api.security.LoginService;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.session.ConnectionManager;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

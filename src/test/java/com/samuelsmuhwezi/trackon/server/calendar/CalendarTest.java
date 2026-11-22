@@ -1,8 +1,8 @@
-package org.traccar.calendar;
+package com.samuelsmuhwezi.trackon.server.calendar;
 
 import net.fortuna.ical4j.data.ParserException;
 import org.junit.jupiter.api.Test;
-import org.traccar.model.Calendar;
+import com.samuelsmuhwezi.trackon.server.model.Calendar;
 
 import java.io.IOException;
 import java.text.DateFormat;

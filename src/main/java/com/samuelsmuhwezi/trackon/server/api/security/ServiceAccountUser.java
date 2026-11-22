@@ -13,9 +13,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.security;
+package com.samuelsmuhwezi.trackon.server.api.security;
 
-import org.traccar.model.User;
+import com.samuelsmuhwezi.trackon.server.model.User;
 
 public class ServiceAccountUser extends User {
 

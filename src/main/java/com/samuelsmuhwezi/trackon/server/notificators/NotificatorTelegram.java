@@ -14,18 +14,18 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.notificators;
+package com.samuelsmuhwezi.trackon.server.notificators;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import org.glassfish.jersey.client.ClientProperties;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.WebHelper;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
-import org.traccar.model.User;
-import org.traccar.notification.NotificationFormatter;
-import org.traccar.notification.NotificationMessage;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.WebHelper;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.notification.NotificationFormatter;
+import com.samuelsmuhwezi.trackon.server.notification.NotificationMessage;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Provider;

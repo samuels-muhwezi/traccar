@@ -1,15 +1,15 @@
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
 import io.netty.channel.Channel;
-import org.traccar.config.Config;
-import org.traccar.database.CommandsManager;
-import org.traccar.database.DeviceLookupService;
-import org.traccar.database.MediaManager;
-import org.traccar.database.StatisticsManager;
-import org.traccar.model.Device;
-import org.traccar.session.ConnectionManager;
-import org.traccar.session.DeviceSession;
-import org.traccar.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.database.CommandsManager;
+import com.samuelsmuhwezi.trackon.server.database.DeviceLookupService;
+import com.samuelsmuhwezi.trackon.server.database.MediaManager;
+import com.samuelsmuhwezi.trackon.server.database.StatisticsManager;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.session.ConnectionManager;
+import com.samuelsmuhwezi.trackon.server.session.DeviceSession;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 
 import java.net.SocketAddress;
 import java.util.HashSet;

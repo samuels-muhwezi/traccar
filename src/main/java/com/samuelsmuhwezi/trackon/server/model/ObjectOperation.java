@@ -1,4 +1,4 @@
-package org.traccar.model;
+package com.samuelsmuhwezi.trackon.server.model;
 
 public enum ObjectOperation {
     ADD,

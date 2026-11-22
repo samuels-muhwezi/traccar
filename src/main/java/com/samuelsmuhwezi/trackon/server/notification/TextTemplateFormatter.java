@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.notification;
+package com.samuelsmuhwezi.trackon.server.notification;
 
 import org.apache.velocity.Template;
 import org.apache.velocity.VelocityContext;
@@ -23,14 +23,14 @@ import org.apache.velocity.tools.generic.EscapeTool;
 import org.apache.velocity.tools.generic.NumberTool;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.api.signature.TokenManager;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.database.LocaleManager;
-import org.traccar.helper.model.UserUtil;
-import org.traccar.model.Server;
-import org.traccar.model.User;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.api.signature.TokenManager;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.database.LocaleManager;
+import com.samuelsmuhwezi.trackon.server.helper.model.UserUtil;
+import com.samuelsmuhwezi.trackon.server.model.Server;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

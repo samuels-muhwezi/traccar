@@ -13,24 +13,24 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandlerContext;
-import org.traccar.config.Keys;
-import org.traccar.database.CommandsManager;
-import org.traccar.database.MediaManager;
-import org.traccar.database.StatisticsManager;
-import org.traccar.helper.UnitsConverter;
-import org.traccar.helper.model.AttributeUtil;
-import org.traccar.model.Command;
-import org.traccar.model.Device;
-import org.traccar.model.Position;
-import org.traccar.session.ConnectionManager;
-import org.traccar.session.DeviceSession;
-import org.traccar.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.database.CommandsManager;
+import com.samuelsmuhwezi.trackon.server.database.MediaManager;
+import com.samuelsmuhwezi.trackon.server.database.StatisticsManager;
+import com.samuelsmuhwezi.trackon.server.helper.UnitsConverter;
+import com.samuelsmuhwezi.trackon.server.helper.model.AttributeUtil;
+import com.samuelsmuhwezi.trackon.server.model.Command;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.ConnectionManager;
+import com.samuelsmuhwezi.trackon.server.session.DeviceSession;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 
 import jakarta.inject.Inject;
 import java.net.InetSocketAddress;

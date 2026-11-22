@@ -13,22 +13,22 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.api.ExtendedObjectResource;
-import org.traccar.model.Event;
-import org.traccar.model.ManagedUser;
-import org.traccar.model.Notification;
-import org.traccar.model.Typed;
-import org.traccar.model.User;
-import org.traccar.notification.NotificationMessage;
-import org.traccar.notification.NotificatorManager;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.api.ExtendedObjectResource;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.ManagedUser;
+import com.samuelsmuhwezi.trackon.server.model.Notification;
+import com.samuelsmuhwezi.trackon.server.model.Typed;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.notification.NotificationMessage;
+import com.samuelsmuhwezi.trackon.server.notification.NotificatorManager;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.Consumes;

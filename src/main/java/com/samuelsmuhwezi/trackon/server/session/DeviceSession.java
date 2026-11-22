@@ -13,13 +13,13 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.session;
+package com.samuelsmuhwezi.trackon.server.session;
 
 import io.netty.channel.Channel;
 import io.netty.handler.codec.http.HttpRequestDecoder;
-import org.traccar.BasePipelineFactory;
-import org.traccar.Protocol;
-import org.traccar.model.Command;
+import com.samuelsmuhwezi.trackon.server.BasePipelineFactory;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.model.Command;
 
 import java.net.SocketAddress;
 import java.util.HashMap;

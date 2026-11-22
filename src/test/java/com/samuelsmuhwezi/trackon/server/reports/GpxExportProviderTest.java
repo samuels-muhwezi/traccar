@@ -1,10 +1,10 @@
-package org.traccar.reports;
+package com.samuelsmuhwezi.trackon.server.reports;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.config.Config;
-import org.traccar.model.Device;
-import org.traccar.model.Position;
-import org.traccar.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
 
 import java.io.ByteArrayOutputStream;
 import java.nio.charset.StandardCharsets;

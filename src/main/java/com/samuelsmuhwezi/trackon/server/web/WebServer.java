@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.web;
+package com.samuelsmuhwezi.trackon.server.web;
 
 import com.google.inject.Injector;
 import com.google.inject.servlet.GuiceFilter;
@@ -38,16 +38,16 @@ import org.glassfish.jersey.server.ResourceConfig;
 import org.glassfish.jersey.servlet.ServletContainer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.BaseProtocol;
-import org.traccar.LifecycleObject;
-import org.traccar.api.ApiResourceConfig;
-import org.traccar.api.CorsResponseFilter;
-import org.traccar.api.MediaFilter;
-import org.traccar.api.resource.ServerResource;
-import org.traccar.api.security.LoginService;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.protocol.OsmAndProtocol;
+import com.samuelsmuhwezi.trackon.server.BaseProtocol;
+import com.samuelsmuhwezi.trackon.server.LifecycleObject;
+import com.samuelsmuhwezi.trackon.server.api.ApiResourceConfig;
+import com.samuelsmuhwezi.trackon.server.api.CorsResponseFilter;
+import com.samuelsmuhwezi.trackon.server.api.MediaFilter;
+import com.samuelsmuhwezi.trackon.server.api.resource.ServerResource;
+import com.samuelsmuhwezi.trackon.server.api.security.LoginService;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.protocol.OsmAndProtocol;
 
 import jakarta.servlet.DispatcherType;
 import jakarta.servlet.SessionCookieConfig;

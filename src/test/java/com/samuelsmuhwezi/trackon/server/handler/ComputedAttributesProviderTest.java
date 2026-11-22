@@ -1,9 +1,9 @@
-package org.traccar.handler;
+package com.samuelsmuhwezi.trackon.server.handler;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.config.Config;
-import org.traccar.model.Attribute;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.model.Attribute;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 import java.util.Date;
 

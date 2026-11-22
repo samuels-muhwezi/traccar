@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.security;
+package com.samuelsmuhwezi.trackon.server.api.security;
 
 import com.nimbusds.jose.JOSEException;
 import com.nimbusds.jose.JOSEObjectType;
@@ -26,12 +26,12 @@ import com.nimbusds.jose.jwk.KeyUse;
 import com.nimbusds.jwt.JWTClaimsSet;
 import com.nimbusds.jwt.SignedJWT;
 import org.apache.commons.codec.binary.Base64;
-import org.traccar.api.signature.CryptoManager;
-import org.traccar.api.signature.TokenManager;
-import org.traccar.config.Config;
-import org.traccar.helper.WebHelper;
-import org.traccar.model.User;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.api.signature.CryptoManager;
+import com.samuelsmuhwezi.trackon.server.api.signature.TokenManager;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.helper.WebHelper;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

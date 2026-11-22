@@ -1,11 +1,11 @@
-package org.traccar.session.state;
+package com.samuelsmuhwezi.trackon.server.session.state;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.BaseTest;
-import org.traccar.helper.DistanceCalculator;
-import org.traccar.model.CompactPosition;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.BaseTest;
+import com.samuelsmuhwezi.trackon.server.helper.DistanceCalculator;
+import com.samuelsmuhwezi.trackon.server.model.CompactPosition;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 import java.text.DateFormat;
 import java.text.ParseException;

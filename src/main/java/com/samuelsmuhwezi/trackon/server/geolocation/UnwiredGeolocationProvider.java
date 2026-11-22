@@ -13,15 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.geolocation;
+package com.samuelsmuhwezi.trackon.server.geolocation;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ObjectNode;
-import org.traccar.model.CellTower;
-import org.traccar.model.Network;
-import org.traccar.model.WifiAccessPoint;
+import com.samuelsmuhwezi.trackon.server.model.CellTower;
+import com.samuelsmuhwezi.trackon.server.model.Network;
+import com.samuelsmuhwezi.trackon.server.model.WifiAccessPoint;
 
 import jakarta.json.JsonObject;
 import jakarta.ws.rs.client.Client;

@@ -13,9 +13,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.mail;
+package com.samuelsmuhwezi.trackon.server.mail;
 
-import org.traccar.model.User;
+import com.samuelsmuhwezi.trackon.server.model.User;
 
 import jakarta.mail.internet.MimeBodyPart;
 import java.util.concurrent.CompletableFuture;

@@ -14,17 +14,17 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
-import org.traccar.api.BaseResource;
-import org.traccar.helper.LogAction;
-import org.traccar.model.BaseModel;
-import org.traccar.model.Device;
-import org.traccar.model.LinkedDevice;
-import org.traccar.model.Permission;
-import org.traccar.model.UserRestrictions;
-import org.traccar.session.cache.CacheManager;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.api.BaseResource;
+import com.samuelsmuhwezi.trackon.server.helper.LogAction;
+import com.samuelsmuhwezi.trackon.server.model.BaseModel;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.LinkedDevice;
+import com.samuelsmuhwezi.trackon.server.model.Permission;
+import com.samuelsmuhwezi.trackon.server.model.UserRestrictions;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;

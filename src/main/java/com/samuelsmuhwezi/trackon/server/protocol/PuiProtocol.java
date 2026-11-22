@@ -13,14 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.handler.codec.mqtt.MqttDecoder;
 import io.netty.handler.codec.mqtt.MqttEncoder;
-import org.traccar.BaseProtocol;
-import org.traccar.PipelineBuilder;
-import org.traccar.TrackerServer;
-import org.traccar.config.Config;
+import com.samuelsmuhwezi.trackon.server.BaseProtocol;
+import com.samuelsmuhwezi.trackon.server.PipelineBuilder;
+import com.samuelsmuhwezi.trackon.server.TrackerServer;
+import com.samuelsmuhwezi.trackon.server.config.Config;
 
 import jakarta.inject.Inject;
 

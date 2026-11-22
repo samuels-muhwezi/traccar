@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.geolocation;
+package com.samuelsmuhwezi.trackon.server.geolocation;
 
 public class GeolocationException extends RuntimeException {
 

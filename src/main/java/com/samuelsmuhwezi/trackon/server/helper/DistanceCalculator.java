@@ -14,10 +14,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.helper;
+package com.samuelsmuhwezi.trackon.server.helper;
 
-import org.traccar.model.CompactPosition;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.CompactPosition;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 public final class DistanceCalculator {
 

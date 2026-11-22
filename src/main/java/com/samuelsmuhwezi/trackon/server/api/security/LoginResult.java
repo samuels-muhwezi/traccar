@@ -1,6 +1,6 @@
-package org.traccar.api.security;
+package com.samuelsmuhwezi.trackon.server.api.security;
 
-import org.traccar.model.User;
+import com.samuelsmuhwezi.trackon.server.model.User;
 
 import java.util.Date;
 

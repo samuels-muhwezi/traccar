@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.geolocation;
+package com.samuelsmuhwezi.trackon.server.geolocation;
 
-import org.traccar.model.CellTower;
-import org.traccar.model.Network;
+import com.samuelsmuhwezi.trackon.server.model.CellTower;
+import com.samuelsmuhwezi.trackon.server.model.Network;
 
 import jakarta.json.JsonObject;
 import jakarta.ws.rs.client.Client;

@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.model;
+package com.samuelsmuhwezi.trackon.server.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import org.traccar.session.ConnectionKey;
+import com.samuelsmuhwezi.trackon.server.session.ConnectionKey;
 
 import java.net.InetSocketAddress;
 import java.net.SocketAddress;

@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler.network;
+package com.samuelsmuhwezi.trackon.server.handler.network;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.channel.ChannelDuplexHandler;
@@ -21,7 +21,7 @@ import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelPromise;
 import io.netty.channel.socket.DatagramChannel;
 import io.netty.channel.socket.DatagramPacket;
-import org.traccar.NetworkMessage;
+import com.samuelsmuhwezi.trackon.server.NetworkMessage;
 
 import java.net.InetSocketAddress;
 

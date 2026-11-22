@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.session.cache;
+package com.samuelsmuhwezi.trackon.server.session.cache;
 
 import com.google.common.collect.MapMaker;
-import org.traccar.model.BaseModel;
+import com.samuelsmuhwezi.trackon.server.model.BaseModel;
 
 import java.util.HashSet;
 import java.util.Map;

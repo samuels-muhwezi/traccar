@@ -14,7 +14,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.geocoder;
+package com.samuelsmuhwezi.trackon.server.geocoder;
 
 import jakarta.json.JsonArray;
 import jakarta.json.JsonObject;

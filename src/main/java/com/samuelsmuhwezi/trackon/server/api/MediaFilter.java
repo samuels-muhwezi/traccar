@@ -14,20 +14,20 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api;
+package com.samuelsmuhwezi.trackon.server.api;
 
 import com.google.inject.Provider;
 import io.netty.handler.codec.http.HttpHeaderNames;
-import org.traccar.api.security.LoginResult;
-import org.traccar.api.security.LoginService;
-import org.traccar.api.security.PermissionsService;
-import org.traccar.database.StatisticsManager;
-import org.traccar.model.Device;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.api.security.LoginResult;
+import com.samuelsmuhwezi.trackon.server.api.security.LoginService;
+import com.samuelsmuhwezi.trackon.server.api.security.PermissionsService;
+import com.samuelsmuhwezi.trackon.server.database.StatisticsManager;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

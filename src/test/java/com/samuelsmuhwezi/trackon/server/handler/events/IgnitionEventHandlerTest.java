@@ -1,10 +1,10 @@
-package org.traccar.handler.events;
+package com.samuelsmuhwezi.trackon.server.handler.events;
 
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
-import org.traccar.BaseTest;
-import org.traccar.model.Position;
-import org.traccar.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.BaseTest;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 
 import static org.mockito.Mockito.mock;
 

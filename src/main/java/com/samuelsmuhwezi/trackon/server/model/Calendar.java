@@ -14,7 +14,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.model;
+package com.samuelsmuhwezi.trackon.server.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import net.fortuna.ical4j.data.CalendarBuilder;
@@ -23,8 +23,8 @@ import net.fortuna.ical4j.model.Component;
 import net.fortuna.ical4j.model.Content;
 import net.fortuna.ical4j.model.Period;
 import net.fortuna.ical4j.model.component.VEvent;
-import org.traccar.storage.QueryIgnore;
-import org.traccar.storage.StorageName;
+import com.samuelsmuhwezi.trackon.server.storage.QueryIgnore;
+import com.samuelsmuhwezi.trackon.server.storage.StorageName;
 
 import java.io.ByteArrayInputStream;
 import java.io.IOException;

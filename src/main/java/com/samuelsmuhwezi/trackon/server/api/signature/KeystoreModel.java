@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.signature;
+package com.samuelsmuhwezi.trackon.server.api.signature;
 
-import org.traccar.model.BaseModel;
-import org.traccar.storage.StorageName;
+import com.samuelsmuhwezi.trackon.server.model.BaseModel;
+import com.samuelsmuhwezi.trackon.server.storage.StorageName;
 
 @StorageName("tc_keystore")
 public class KeystoreModel extends BaseModel {

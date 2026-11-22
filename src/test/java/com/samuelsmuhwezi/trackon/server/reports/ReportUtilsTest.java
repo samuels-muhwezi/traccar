@@ -1,21 +1,21 @@
-package org.traccar.reports;
+package com.samuelsmuhwezi.trackon.server.reports;
 
 import org.apache.velocity.app.VelocityEngine;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.traccar.BaseTest;
-import org.traccar.api.security.PermissionsService;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.model.PositionUtil;
-import org.traccar.model.Device;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
-import org.traccar.reports.common.ReportUtils;
-import org.traccar.reports.model.StopReportItem;
-import org.traccar.reports.model.TripReportItem;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.BaseTest;
+import com.samuelsmuhwezi.trackon.server.api.security.PermissionsService;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.model.PositionUtil;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.reports.common.ReportUtils;
+import com.samuelsmuhwezi.trackon.server.reports.model.StopReportItem;
+import com.samuelsmuhwezi.trackon.server.reports.model.TripReportItem;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import java.text.DateFormat;
 import java.text.ParseException;

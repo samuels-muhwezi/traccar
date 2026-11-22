@@ -14,26 +14,26 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler.events;
+package com.samuelsmuhwezi.trackon.server.handler.events;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.model.AttributeUtil;
-import org.traccar.model.Device;
-import org.traccar.model.Position;
-import org.traccar.reports.common.TripsConfig;
-import org.traccar.session.cache.CacheManager;
-import org.traccar.session.state.MotionProcessor;
-import org.traccar.session.state.MotionState;
-import org.traccar.session.state.NewMotionProcessor;
-import org.traccar.session.state.NewMotionState;
-import org.traccar.storage.Storage;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.model.AttributeUtil;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.reports.common.TripsConfig;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.session.state.MotionProcessor;
+import com.samuelsmuhwezi.trackon.server.session.state.MotionState;
+import com.samuelsmuhwezi.trackon.server.session.state.NewMotionProcessor;
+import com.samuelsmuhwezi.trackon.server.session.state.NewMotionState;
+import com.samuelsmuhwezi.trackon.server.storage.Storage;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import java.util.Date;

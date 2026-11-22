@@ -13,13 +13,13 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api;
+package com.samuelsmuhwezi.trackon.server.api;
 
 import org.glassfish.jersey.jackson.JacksonFeature;
 import org.glassfish.jersey.server.ResourceConfig;
-import org.traccar.api.resource.ServerResource;
-import org.traccar.api.security.SecurityRequestFilter;
-import org.traccar.helper.ObjectMapperContextResolver;
+import com.samuelsmuhwezi.trackon.server.api.resource.ServerResource;
+import com.samuelsmuhwezi.trackon.server.api.security.SecurityRequestFilter;
+import com.samuelsmuhwezi.trackon.server.helper.ObjectMapperContextResolver;
 
 public final class ApiResourceConfig {
 

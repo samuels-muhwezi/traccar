@@ -14,9 +14,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.geofence;
+package com.samuelsmuhwezi.trackon.server.geofence;
 
-import org.traccar.helper.DistanceCalculator;
+import com.samuelsmuhwezi.trackon.server.helper.DistanceCalculator;
 
 import java.text.ParseException;
 import java.util.ArrayList;

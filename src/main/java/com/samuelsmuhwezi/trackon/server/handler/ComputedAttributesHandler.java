@@ -14,14 +14,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler;
+package com.samuelsmuhwezi.trackon.server.handler;
 
 import org.apache.commons.jexl3.JexlException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.model.Attribute;
-import org.traccar.model.Position;
-import org.traccar.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.model.Attribute;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 
 import jakarta.inject.Inject;
 import java.util.Comparator;

@@ -13,16 +13,16 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
-import org.traccar.BaseProtocolEncoder;
-import org.traccar.Protocol;
-import org.traccar.helper.BitUtil;
-import org.traccar.helper.CharsetUtil;
-import org.traccar.helper.Checksum;
-import org.traccar.model.Command;
+import com.samuelsmuhwezi.trackon.server.BaseProtocolEncoder;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.helper.BitUtil;
+import com.samuelsmuhwezi.trackon.server.helper.CharsetUtil;
+import com.samuelsmuhwezi.trackon.server.helper.Checksum;
+import com.samuelsmuhwezi.trackon.server.model.Command;
 
 public class KhdProtocolEncoder extends BaseProtocolEncoder {
 

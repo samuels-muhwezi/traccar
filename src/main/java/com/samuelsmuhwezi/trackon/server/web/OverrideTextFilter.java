@@ -13,14 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.web;
+package com.samuelsmuhwezi.trackon.server.web;
 
 import com.google.inject.Provider;
-import org.traccar.api.security.PermissionsService;
-import org.traccar.config.Config;
-import org.traccar.helper.WebHelper;
-import org.traccar.model.Server;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.api.security.PermissionsService;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.helper.WebHelper;
+import com.samuelsmuhwezi.trackon.server.model.Server;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
@@ -83,8 +83,8 @@ public class OverrideTextFilter implements Filter {
                     throw new RuntimeException(e);
                 }
 
-                String title = server.getString("title", "Traccar");
-                String description = server.getString("description", "Traccar GPS Tracking System");
+                String title = server.getString("title", "Trackon");
+                String description = server.getString("description", "Trackon GPS Tracking System");
                 String colorPrimary = server.getString("colorPrimary", "#1a237e");
 
                 String alteredContent = new String(wrappedResponse.getCapture(), StandardCharsets.UTF_8)

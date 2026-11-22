@@ -1,9 +1,9 @@
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.handler.codec.http.HttpMethod;
 import org.junit.jupiter.api.Test;
-import org.traccar.ProtocolTest;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.ProtocolTest;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 public class SmartcarProtocolDecoderTest extends ProtocolTest {
 

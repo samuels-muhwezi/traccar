@@ -13,15 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.model;
+package com.samuelsmuhwezi.trackon.server.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import org.traccar.geofence.GeofenceCircle;
-import org.traccar.geofence.GeofenceGeometry;
-import org.traccar.geofence.GeofencePolygon;
-import org.traccar.geofence.GeofencePolyline;
-import org.traccar.storage.QueryIgnore;
-import org.traccar.storage.StorageName;
+import com.samuelsmuhwezi.trackon.server.geofence.GeofenceCircle;
+import com.samuelsmuhwezi.trackon.server.geofence.GeofenceGeometry;
+import com.samuelsmuhwezi.trackon.server.geofence.GeofencePolygon;
+import com.samuelsmuhwezi.trackon.server.geofence.GeofencePolyline;
+import com.samuelsmuhwezi.trackon.server.storage.QueryIgnore;
+import com.samuelsmuhwezi.trackon.server.storage.StorageName;
 
 import java.text.ParseException;
 

@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.web;
+package com.samuelsmuhwezi.trackon.server.web;
 
 import com.google.inject.servlet.ServletModule;
-import org.traccar.api.AsyncSocketServlet;
+import com.samuelsmuhwezi.trackon.server.api.AsyncSocketServlet;
 
 public class WebModule extends ServletModule {
 

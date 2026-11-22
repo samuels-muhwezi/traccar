@@ -14,30 +14,30 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
-import org.traccar.api.SimpleObjectResource;
-import org.traccar.helper.LogAction;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
-import org.traccar.model.Report;
-import org.traccar.model.UserRestrictions;
-import org.traccar.reports.CombinedReportProvider;
-import org.traccar.reports.DevicesReportProvider;
-import org.traccar.reports.EventsReportProvider;
-import org.traccar.reports.GeofenceReportProvider;
-import org.traccar.reports.RouteReportProvider;
-import org.traccar.reports.StopsReportProvider;
-import org.traccar.reports.SummaryReportProvider;
-import org.traccar.reports.TripsReportProvider;
-import org.traccar.reports.common.ReportExecutor;
-import org.traccar.reports.common.ReportMailer;
-import org.traccar.reports.model.CombinedReportItem;
-import org.traccar.reports.model.GeofenceReportItem;
-import org.traccar.reports.model.StopReportItem;
-import org.traccar.reports.model.SummaryReportItem;
-import org.traccar.reports.model.TripReportItem;
-import org.traccar.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.api.SimpleObjectResource;
+import com.samuelsmuhwezi.trackon.server.helper.LogAction;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.Report;
+import com.samuelsmuhwezi.trackon.server.model.UserRestrictions;
+import com.samuelsmuhwezi.trackon.server.reports.CombinedReportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.DevicesReportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.EventsReportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.GeofenceReportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.RouteReportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.StopsReportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.SummaryReportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.TripsReportProvider;
+import com.samuelsmuhwezi.trackon.server.reports.common.ReportExecutor;
+import com.samuelsmuhwezi.trackon.server.reports.common.ReportMailer;
+import com.samuelsmuhwezi.trackon.server.reports.model.CombinedReportItem;
+import com.samuelsmuhwezi.trackon.server.reports.model.GeofenceReportItem;
+import com.samuelsmuhwezi.trackon.server.reports.model.StopReportItem;
+import com.samuelsmuhwezi.trackon.server.reports.model.SummaryReportItem;
+import com.samuelsmuhwezi.trackon.server.reports.model.TripReportItem;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 
 import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;

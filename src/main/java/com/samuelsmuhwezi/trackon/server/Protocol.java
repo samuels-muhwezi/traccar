@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar;
+package com.samuelsmuhwezi.trackon.server;
 
 import io.netty.channel.Channel;
-import org.traccar.model.Command;
+import com.samuelsmuhwezi.trackon.server.model.Command;
 
 import java.net.SocketAddress;
 import java.util.Collection;

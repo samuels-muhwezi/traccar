@@ -13,20 +13,20 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.channel.Channel;
-import org.traccar.BaseProtocolDecoder;
-import org.traccar.NetworkMessage;
-import org.traccar.Protocol;
-import org.traccar.config.Keys;
-import org.traccar.helper.DateBuilder;
-import org.traccar.helper.Parser;
-import org.traccar.helper.PatternBuilder;
-import org.traccar.helper.UnitsConverter;
-import org.traccar.helper.model.AttributeUtil;
-import org.traccar.model.Position;
-import org.traccar.session.DeviceSession;
+import com.samuelsmuhwezi.trackon.server.BaseProtocolDecoder;
+import com.samuelsmuhwezi.trackon.server.NetworkMessage;
+import com.samuelsmuhwezi.trackon.server.Protocol;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.DateBuilder;
+import com.samuelsmuhwezi.trackon.server.helper.Parser;
+import com.samuelsmuhwezi.trackon.server.helper.PatternBuilder;
+import com.samuelsmuhwezi.trackon.server.helper.UnitsConverter;
+import com.samuelsmuhwezi.trackon.server.helper.model.AttributeUtil;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.DeviceSession;
 
 import java.net.InetSocketAddress;
 import java.net.SocketAddress;

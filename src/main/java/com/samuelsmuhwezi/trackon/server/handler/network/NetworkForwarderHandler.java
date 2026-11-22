@@ -13,14 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler.network;
+package com.samuelsmuhwezi.trackon.server.handler.network;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelInboundHandlerAdapter;
 import io.netty.channel.socket.DatagramChannel;
 import io.netty.channel.socket.DatagramPacket;
-import org.traccar.forward.NetworkForwarder;
+import com.samuelsmuhwezi.trackon.server.forward.NetworkForwarder;
 
 import jakarta.inject.Inject;
 import java.net.InetSocketAddress;

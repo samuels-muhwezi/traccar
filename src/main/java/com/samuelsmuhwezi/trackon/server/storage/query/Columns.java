@@ -13,9 +13,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.storage.query;
+package com.samuelsmuhwezi.trackon.server.storage.query;
 
-import org.traccar.helper.ReflectionCache;
+import com.samuelsmuhwezi.trackon.server.helper.ReflectionCache;
 
 import java.util.Arrays;
 import java.util.List;

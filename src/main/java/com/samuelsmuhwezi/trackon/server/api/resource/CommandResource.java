@@ -15,31 +15,31 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.BaseProtocol;
-import org.traccar.ServerManager;
-import org.traccar.api.ExtendedObjectResource;
-import org.traccar.command.CommandSender;
-import org.traccar.command.CommandSenderManager;
-import org.traccar.database.CommandsManager;
-import org.traccar.helper.LogAction;
-import org.traccar.helper.model.DeviceUtil;
-import org.traccar.model.Command;
-import org.traccar.model.Device;
-import org.traccar.model.Group;
-import org.traccar.model.Position;
-import org.traccar.model.QueuedCommand;
-import org.traccar.model.Typed;
-import org.traccar.model.User;
-import org.traccar.model.UserRestrictions;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Order;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.BaseProtocol;
+import com.samuelsmuhwezi.trackon.server.ServerManager;
+import com.samuelsmuhwezi.trackon.server.api.ExtendedObjectResource;
+import com.samuelsmuhwezi.trackon.server.command.CommandSender;
+import com.samuelsmuhwezi.trackon.server.command.CommandSenderManager;
+import com.samuelsmuhwezi.trackon.server.database.CommandsManager;
+import com.samuelsmuhwezi.trackon.server.helper.LogAction;
+import com.samuelsmuhwezi.trackon.server.helper.model.DeviceUtil;
+import com.samuelsmuhwezi.trackon.server.model.Command;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Group;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.QueuedCommand;
+import com.samuelsmuhwezi.trackon.server.model.Typed;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.model.UserRestrictions;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Order;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;

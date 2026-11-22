@@ -1,10 +1,10 @@
-package org.traccar.geolocation;
+package com.samuelsmuhwezi.trackon.server.geolocation;
 
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
-import org.traccar.BaseTest;
-import org.traccar.model.CellTower;
-import org.traccar.model.Network;
+import com.samuelsmuhwezi.trackon.server.BaseTest;
+import com.samuelsmuhwezi.trackon.server.model.CellTower;
+import com.samuelsmuhwezi.trackon.server.model.Network;
 
 import jakarta.ws.rs.client.Client;
 import jakarta.ws.rs.client.ClientBuilder;

@@ -1,12 +1,12 @@
-Traccar is a free and open source GPS tracking system.
+Trackon is an open-source GPS tracking system derived from Traccar.
 
 Installation instructions are available on the official website:
 
-Windows - https://www.traccar.org/windows/
-Linux   - https://www.traccar.org/linux/
-Docker  - https://www.traccar.org/docker/
-Other   - https://www.traccar.org/manual-installation/
+Windows - use the Trackon Windows installer
+Linux   - use the included Trackon systemd service
+Docker  - adapt the upstream Traccar container configuration for Trackon
+Other   - see the Trackon Server README
 
 If you have any questions or problems visit support page:
 
-https://www.traccar.org/support/
+Upstream documentation: https://www.traccar.org/documentation/

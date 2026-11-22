@@ -1,10 +1,10 @@
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.ProtocolTest;
-import org.traccar.model.CellTower;
-import org.traccar.model.Network;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.ProtocolTest;
+import com.samuelsmuhwezi.trackon.server.model.CellTower;
+import com.samuelsmuhwezi.trackon.server.model.Network;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 public class WialonProtocolDecoderTest extends ProtocolTest {
 

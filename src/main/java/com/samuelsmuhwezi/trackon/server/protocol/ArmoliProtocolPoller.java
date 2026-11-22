@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import io.netty.channel.Channel;
-import org.traccar.BaseProtocolPoller;
-import org.traccar.Protocol;
+import com.samuelsmuhwezi.trackon.server.BaseProtocolPoller;
+import com.samuelsmuhwezi.trackon.server.Protocol;
 
 import java.net.SocketAddress;
 

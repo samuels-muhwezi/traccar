@@ -13,23 +13,23 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.api.resource;
+package com.samuelsmuhwezi.trackon.server.api.resource;
 
 import com.nimbusds.oauth2.sdk.ParseException;
-import org.traccar.api.BaseResource;
-import org.traccar.api.security.CodeRequiredException;
-import org.traccar.api.security.LoginResult;
-import org.traccar.api.security.LoginService;
-import org.traccar.api.signature.TokenManager;
-import org.traccar.database.OpenIdProvider;
-import org.traccar.helper.LogAction;
-import org.traccar.helper.SessionHelper;
-import org.traccar.model.RevokedToken;
-import org.traccar.model.User;
-import org.traccar.storage.StorageException;
-import org.traccar.storage.query.Columns;
-import org.traccar.storage.query.Condition;
-import org.traccar.storage.query.Request;
+import com.samuelsmuhwezi.trackon.server.api.BaseResource;
+import com.samuelsmuhwezi.trackon.server.api.security.CodeRequiredException;
+import com.samuelsmuhwezi.trackon.server.api.security.LoginResult;
+import com.samuelsmuhwezi.trackon.server.api.security.LoginService;
+import com.samuelsmuhwezi.trackon.server.api.signature.TokenManager;
+import com.samuelsmuhwezi.trackon.server.database.OpenIdProvider;
+import com.samuelsmuhwezi.trackon.server.helper.LogAction;
+import com.samuelsmuhwezi.trackon.server.helper.SessionHelper;
+import com.samuelsmuhwezi.trackon.server.model.RevokedToken;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.storage.StorageException;
+import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
+import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
+import com.samuelsmuhwezi.trackon.server.storage.query.Request;
 
 import jakarta.annotation.Nullable;
 import jakarta.annotation.security.PermitAll;

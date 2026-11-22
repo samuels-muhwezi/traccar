@@ -1,11 +1,11 @@
-package org.traccar.handler.events;
+package com.samuelsmuhwezi.trackon.server.handler.events;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.BaseTest;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
-import org.traccar.session.state.OverspeedProcessor;
-import org.traccar.session.state.OverspeedState;
+import com.samuelsmuhwezi.trackon.server.BaseTest;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.state.OverspeedProcessor;
+import com.samuelsmuhwezi.trackon.server.session.state.OverspeedState;
 
 import java.text.DateFormat;
 import java.text.ParseException;

@@ -14,9 +14,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.model;
+package com.samuelsmuhwezi.trackon.server.model;
 
-import org.traccar.storage.StorageName;
+import com.samuelsmuhwezi.trackon.server.storage.StorageName;
 
 @StorageName("tc_users")
 public class ManagedUser extends User {}

@@ -13,15 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler.events;
+package com.samuelsmuhwezi.trackon.server.handler.events;
 
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.model.Calendar;
-import org.traccar.model.Event;
-import org.traccar.model.Geofence;
-import org.traccar.model.Position;
-import org.traccar.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.model.Calendar;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Geofence;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 
 import jakarta.inject.Inject;
 import java.util.HashSet;

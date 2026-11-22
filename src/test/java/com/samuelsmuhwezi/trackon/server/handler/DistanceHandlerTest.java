@@ -1,9 +1,9 @@
-package org.traccar.handler;
+package com.samuelsmuhwezi.trackon.server.handler;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.config.Config;
-import org.traccar.model.Position;
-import org.traccar.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.mockito.Mockito.mock;

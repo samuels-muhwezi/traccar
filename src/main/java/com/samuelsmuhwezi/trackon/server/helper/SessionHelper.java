@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.helper;
+package com.samuelsmuhwezi.trackon.server.helper;
 
 import io.netty.handler.codec.http.HttpHeaderNames;
-import org.traccar.model.User;
+import com.samuelsmuhwezi.trackon.server.model.User;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;

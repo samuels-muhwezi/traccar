@@ -1,8 +1,8 @@
-package org.traccar.speedlimit;
+package com.samuelsmuhwezi.trackon.server.speedlimit;
 
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
-import org.traccar.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Config;
 
 import jakarta.ws.rs.client.Client;
 import jakarta.ws.rs.client.ClientBuilder;

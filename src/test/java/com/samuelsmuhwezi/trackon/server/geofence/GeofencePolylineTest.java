@@ -1,4 +1,4 @@
-package org.traccar.geofence;
+package com.samuelsmuhwezi.trackon.server.geofence;
 
 import org.junit.jupiter.api.Test;
 

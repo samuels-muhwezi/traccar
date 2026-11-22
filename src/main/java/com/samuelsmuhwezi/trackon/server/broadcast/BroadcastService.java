@@ -13,9 +13,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.broadcast;
+package com.samuelsmuhwezi.trackon.server.broadcast;
 
-import org.traccar.LifecycleObject;
+import com.samuelsmuhwezi.trackon.server.LifecycleObject;
 
 public interface BroadcastService extends LifecycleObject, BroadcastInterface {
     boolean singleInstance();

@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.reports.model;
+package com.samuelsmuhwezi.trackon.server.reports.model;
 
-import org.traccar.model.Device;
-import org.traccar.model.Position;
+import com.samuelsmuhwezi.trackon.server.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Position;
 
 public class DeviceReportItem {
 

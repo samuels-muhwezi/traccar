@@ -14,7 +14,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.notification;
+package com.samuelsmuhwezi.trackon.server.notification;
 
 public record NotificationMessage(String subject, String digest, String body, boolean priority) {
     public NotificationMessage {

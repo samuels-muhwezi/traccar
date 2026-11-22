@@ -13,14 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.reports.common;
+package com.samuelsmuhwezi.trackon.server.reports.common;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.api.security.PermissionsService;
-import org.traccar.mail.MailManager;
-import org.traccar.model.User;
-import org.traccar.notification.TextTemplateFormatter;
+import com.samuelsmuhwezi.trackon.server.api.security.PermissionsService;
+import com.samuelsmuhwezi.trackon.server.mail.MailManager;
+import com.samuelsmuhwezi.trackon.server.model.User;
+import com.samuelsmuhwezi.trackon.server.notification.TextTemplateFormatter;
 
 import jakarta.activation.DataHandler;
 import jakarta.inject.Inject;

@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.handler.network;
+package com.samuelsmuhwezi.trackon.server.handler.network;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.ByteBufUtil;
@@ -22,15 +22,15 @@ import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelPromise;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.traccar.BaseProtocol;
-import org.traccar.NetworkMessage;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.helper.BufferUtil;
-import org.traccar.helper.NetworkUtil;
-import org.traccar.model.LogRecord;
-import org.traccar.protocol.Jt1078Protocol;
-import org.traccar.session.ConnectionManager;
+import com.samuelsmuhwezi.trackon.server.BaseProtocol;
+import com.samuelsmuhwezi.trackon.server.NetworkMessage;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.helper.BufferUtil;
+import com.samuelsmuhwezi.trackon.server.helper.NetworkUtil;
+import com.samuelsmuhwezi.trackon.server.model.LogRecord;
+import com.samuelsmuhwezi.trackon.server.protocol.Jt1078Protocol;
+import com.samuelsmuhwezi.trackon.server.session.ConnectionManager;
 
 import jakarta.inject.Inject;
 import java.nio.charset.StandardCharsets;

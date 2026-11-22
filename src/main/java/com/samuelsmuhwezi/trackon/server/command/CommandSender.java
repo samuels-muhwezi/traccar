@@ -1,7 +1,7 @@
-package org.traccar.command;
+package com.samuelsmuhwezi.trackon.server.command;
 
-import org.traccar.model.Command;
-import org.traccar.model.Device;
+import com.samuelsmuhwezi.trackon.server.model.Command;
+import com.samuelsmuhwezi.trackon.server.model.Device;
 
 import java.util.Collection;
 

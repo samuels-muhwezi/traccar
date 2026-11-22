@@ -1,9 +1,9 @@
-package org.traccar.protocol;
+package com.samuelsmuhwezi.trackon.server.protocol;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.ProtocolTest;
-import org.traccar.model.Command;
-import org.traccar.model.Device;
+import com.samuelsmuhwezi.trackon.server.ProtocolTest;
+import com.samuelsmuhwezi.trackon.server.model.Command;
+import com.samuelsmuhwezi.trackon.server.model.Device;
 
 import static org.mockito.Mockito.when;
 

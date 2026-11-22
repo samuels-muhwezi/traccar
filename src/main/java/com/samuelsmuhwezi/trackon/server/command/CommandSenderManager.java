@@ -13,12 +13,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.command;
+package com.samuelsmuhwezi.trackon.server.command;
 
 import com.google.inject.Injector;
-import org.traccar.config.Config;
-import org.traccar.config.Keys;
-import org.traccar.model.Device;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.Keys;
+import com.samuelsmuhwezi.trackon.server.model.Device;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

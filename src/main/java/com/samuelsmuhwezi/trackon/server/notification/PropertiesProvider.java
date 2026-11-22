@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.notification;
+package com.samuelsmuhwezi.trackon.server.notification;
 
-import org.traccar.config.Config;
-import org.traccar.config.ConfigKey;
-import org.traccar.model.ExtendedModel;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.config.ConfigKey;
+import com.samuelsmuhwezi.trackon.server.model.ExtendedModel;
 
 public class PropertiesProvider {
 

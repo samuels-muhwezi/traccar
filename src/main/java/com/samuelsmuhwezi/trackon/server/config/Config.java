@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.config;
+package com.samuelsmuhwezi.trackon.server.config;
 
 import com.google.common.annotations.VisibleForTesting;
 import com.google.inject.name.Named;
-import org.traccar.helper.Log;
+import com.samuelsmuhwezi.trackon.server.helper.Log;
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;

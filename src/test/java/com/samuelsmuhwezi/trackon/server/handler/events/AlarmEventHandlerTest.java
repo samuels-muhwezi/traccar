@@ -1,11 +1,11 @@
-package org.traccar.handler.events;
+package com.samuelsmuhwezi.trackon.server.handler.events;
 
 import org.junit.jupiter.api.Test;
-import org.traccar.BaseTest;
-import org.traccar.config.Config;
-import org.traccar.model.Event;
-import org.traccar.model.Position;
-import org.traccar.session.cache.CacheManager;
+import com.samuelsmuhwezi.trackon.server.BaseTest;
+import com.samuelsmuhwezi.trackon.server.config.Config;
+import com.samuelsmuhwezi.trackon.server.model.Event;
+import com.samuelsmuhwezi.trackon.server.model.Position;
+import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 
 import java.util.ArrayList;
 import java.util.List;

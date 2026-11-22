@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.traccar.media;
+package com.samuelsmuhwezi.trackon.server.media;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
-import org.traccar.helper.Checksum;
+import com.samuelsmuhwezi.trackon.server.helper.Checksum;
 
 public class VideoStreamWriter {
 
