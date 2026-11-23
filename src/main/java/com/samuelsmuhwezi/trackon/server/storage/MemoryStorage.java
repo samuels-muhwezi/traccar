@@ -15,6 +15,7 @@
  */
 package com.samuelsmuhwezi.trackon.server.storage;
 
+<<<<<<< HEAD:src/main/java/com/samuelsmuhwezi/trackon/server/storage/MemoryStorage.java
 import com.samuelsmuhwezi.trackon.server.helper.ReflectionCache;
 import com.samuelsmuhwezi.trackon.server.model.BaseModel;
 import com.samuelsmuhwezi.trackon.server.model.Device;
@@ -27,6 +28,19 @@ import com.samuelsmuhwezi.trackon.server.model.Server;
 import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
 import com.samuelsmuhwezi.trackon.server.storage.query.Order;
 import com.samuelsmuhwezi.trackon.server.storage.query.Request;
+=======
+import org.traccar.helper.ReflectionCache;
+import org.traccar.model.Device;
+import org.traccar.model.Group;
+import org.traccar.model.GroupedModel;
+import org.traccar.model.Pair;
+import org.traccar.model.Permission;
+import org.traccar.model.Position;
+import org.traccar.model.Server;
+import org.traccar.storage.query.Condition;
+import org.traccar.storage.query.Order;
+import org.traccar.storage.query.Request;
+>>>>>>> 36cbe98c0fe2399525365ea8ab37033cdaafb153:src/main/java/org/traccar/storage/MemoryStorage.java
 
 import java.lang.invoke.MethodHandle;
 import java.util.Collection;
@@ -125,10 +139,6 @@ public class MemoryStorage extends Storage {
             }
             case Condition.LatestPositions condition -> {
                 long positionId = (Long) retrieveValue(object, "id");
-                if (condition.getDeviceId() > 0
-                        && (Long) retrieveValue(object, "deviceId") != condition.getDeviceId()) {
-                    yield false;
-                }
                 yield objects.computeIfAbsent(Device.class, key -> new ConcurrentHashMap<>()).values().stream()
                         .filter(device -> checkCondition(condition.getCondition(), device))
                         .anyMatch(device -> (Long) retrieveValue(device, "positionId") == positionId);
@@ -255,13 +265,13 @@ public class MemoryStorage extends Storage {
     }
 
     @Override
-    public List<Permission> getPermissions(
-            Class<? extends BaseModel> ownerClass, long ownerId,
-            Class<? extends BaseModel> propertyClass, long propertyId) {
-        return getPermissionsSet(ownerClass, propertyClass).stream()
-                .filter(pair -> ownerId == 0 || pair.first().equals(ownerId))
-                .filter(pair -> propertyId == 0 || pair.second().equals(propertyId))
-                .map(pair -> new Permission(ownerClass, pair.first(), propertyClass, pair.second()))
+    public List<Permission> getPermissions(List<Permission> filters) {
+        return filters.stream().flatMap(filter -> getPermissionsSet(filter.getOwnerClass(), filter.getPropertyClass())
+                .stream()
+                .filter(pair -> filter.getOwnerId() == 0 || pair.first().equals(filter.getOwnerId()))
+                .filter(pair -> filter.getPropertyId() == 0 || pair.second().equals(filter.getPropertyId()))
+                .map(pair -> new Permission(
+                        filter.getOwnerClass(), pair.first(), filter.getPropertyClass(), pair.second())))
                 .toList();
     }
 

@@ -16,6 +16,7 @@
 package com.samuelsmuhwezi.trackon.server.api.security;
 
 import com.google.inject.servlet.RequestScoped;
+<<<<<<< HEAD:src/main/java/com/samuelsmuhwezi/trackon/server/api/security/PermissionsService.java
 import com.samuelsmuhwezi.trackon.server.model.BaseModel;
 import com.samuelsmuhwezi.trackon.server.model.Calendar;
 import com.samuelsmuhwezi.trackon.server.model.Command;
@@ -34,8 +35,30 @@ import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
 import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
 import com.samuelsmuhwezi.trackon.server.storage.query.Request;
+=======
+import org.traccar.model.BaseModel;
+import org.traccar.model.Calendar;
+import org.traccar.model.Command;
+import org.traccar.model.Device;
+import org.traccar.model.Group;
+import org.traccar.model.GroupedModel;
+import org.traccar.model.LinkedDevice;
+import org.traccar.model.ManagedUser;
+import org.traccar.model.Notification;
+import org.traccar.model.Permission;
+import org.traccar.model.Schedulable;
+import org.traccar.model.Server;
+import org.traccar.model.User;
+import org.traccar.model.UserRestrictions;
+import org.traccar.storage.Storage;
+import org.traccar.storage.StorageException;
+import org.traccar.storage.query.Columns;
+import org.traccar.storage.query.Condition;
+import org.traccar.storage.query.Request;
+>>>>>>> 36cbe98c0fe2399525365ea8ab37033cdaafb153:src/main/java/org/traccar/api/security/PermissionsService.java
 
 import jakarta.inject.Inject;
+import java.util.List;
 import java.util.Objects;
 
 @RequestScoped
@@ -171,7 +194,8 @@ public class PermissionsService {
     public void checkUser(long userId, long managedUserId) throws StorageException, SecurityException {
         if (userId != managedUserId && !getUser(userId).getAdministrator()) {
             if (!getUser(userId).getManager()
-                    || storage.getPermissions(User.class, userId, ManagedUser.class, managedUserId).isEmpty()) {
+                    || storage.getPermissions(List.of(new Permission(
+                            User.class, userId, ManagedUser.class, managedUserId))).isEmpty()) {
                 throw new SecurityException("User access denied");
             }
         }

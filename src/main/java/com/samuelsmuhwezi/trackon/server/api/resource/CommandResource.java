@@ -19,6 +19,7 @@ package com.samuelsmuhwezi.trackon.server.api.resource;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+<<<<<<< HEAD:src/main/java/com/samuelsmuhwezi/trackon/server/api/resource/CommandResource.java
 import com.samuelsmuhwezi.trackon.server.BaseProtocol;
 import com.samuelsmuhwezi.trackon.server.ServerManager;
 import com.samuelsmuhwezi.trackon.server.api.ExtendedObjectResource;
@@ -40,6 +41,30 @@ import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
 import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
 import com.samuelsmuhwezi.trackon.server.storage.query.Order;
 import com.samuelsmuhwezi.trackon.server.storage.query.Request;
+=======
+import org.traccar.BaseProtocol;
+import org.traccar.ServerManager;
+import org.traccar.api.ExtendedObjectResource;
+import org.traccar.command.CommandSender;
+import org.traccar.command.CommandSenderManager;
+import org.traccar.database.CommandsManager;
+import org.traccar.helper.LogAction;
+import org.traccar.helper.model.DeviceUtil;
+import org.traccar.helper.model.PositionUtil;
+import org.traccar.model.Command;
+import org.traccar.model.Device;
+import org.traccar.model.Group;
+import org.traccar.model.Position;
+import org.traccar.model.QueuedCommand;
+import org.traccar.model.Typed;
+import org.traccar.model.User;
+import org.traccar.model.UserRestrictions;
+import org.traccar.storage.StorageException;
+import org.traccar.storage.query.Columns;
+import org.traccar.storage.query.Condition;
+import org.traccar.storage.query.Order;
+import org.traccar.storage.query.Request;
+>>>>>>> 36cbe98c0fe2399525365ea8ab37033cdaafb153:src/main/java/org/traccar/api/resource/CommandResource.java
 
 import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;
@@ -85,8 +110,7 @@ public class CommandResource extends ExtendedObjectResource<Command> {
     }
 
     private BaseProtocol getDeviceProtocol(long deviceId) throws StorageException {
-        Position position = storage.getObject(Position.class, new Request(
-                new Columns.All(), new Condition.LatestPositions(deviceId)));
+        Position position = PositionUtil.getLatestPosition(storage, deviceId);
         if (position != null) {
             return serverManager.getProtocol(position.getProtocol());
         } else {

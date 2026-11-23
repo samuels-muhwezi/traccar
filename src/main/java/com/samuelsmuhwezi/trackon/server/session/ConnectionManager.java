@@ -18,6 +18,7 @@ package com.samuelsmuhwezi.trackon.server.session;
 import io.netty.channel.Channel;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+<<<<<<< HEAD:src/main/java/com/samuelsmuhwezi/trackon/server/session/ConnectionManager.java
 import com.samuelsmuhwezi.trackon.server.Protocol;
 import com.samuelsmuhwezi.trackon.server.broadcast.BroadcastInterface;
 import com.samuelsmuhwezi.trackon.server.broadcast.BroadcastService;
@@ -39,6 +40,30 @@ import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
 import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
 import com.samuelsmuhwezi.trackon.server.storage.query.Request;
+=======
+import org.traccar.Protocol;
+import org.traccar.broadcast.BroadcastInterface;
+import org.traccar.broadcast.BroadcastService;
+import org.traccar.config.Config;
+import org.traccar.config.Keys;
+import org.traccar.database.DeviceLookupService;
+import org.traccar.database.DeviceUpdateManager;
+import org.traccar.database.NotificationManager;
+import org.traccar.helper.model.AttributeUtil;
+import org.traccar.model.BaseModel;
+import org.traccar.model.Device;
+import org.traccar.model.Event;
+import org.traccar.model.LogRecord;
+import org.traccar.model.ObjectOperation;
+import org.traccar.model.Position;
+import org.traccar.model.User;
+import org.traccar.session.cache.CacheManager;
+import org.traccar.storage.Storage;
+import org.traccar.storage.StorageException;
+import org.traccar.storage.query.Columns;
+import org.traccar.storage.query.Condition;
+import org.traccar.storage.query.Request;
+>>>>>>> 36cbe98c0fe2399525365ea8ab37033cdaafb153:src/main/java/org/traccar/session/ConnectionManager.java
 
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
@@ -149,6 +174,9 @@ public class ConnectionManager implements BroadcastInterface {
         if (device == null && config.getBoolean(Keys.DATABASE_REGISTER_UNKNOWN)) {
             if (firstUniqueId.matches(config.getString(Keys.DATABASE_REGISTER_UNKNOWN_REGEX))) {
                 device = addUnknownDevice(firstUniqueId);
+                if (device != null) {
+                    cacheManager.invalidateObject(true, Device.class, device.getId(), ObjectOperation.ADD);
+                }
             }
         }
 
@@ -173,7 +201,7 @@ public class ConnectionManager implements BroadcastInterface {
                     .put(device.getUniqueId(), deviceSession);
             sessionsByDeviceId.put(device.getId(), deviceSession);
 
-            cacheManager.addDevice(device.getId(), connectionKey);
+            cacheManager.addDevice(device.getId(), device, connectionKey);
             if (oldSession != null) {
                 cacheManager.removeDevice(device.getId(), oldSession.getConnectionKey());
             }

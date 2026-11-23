@@ -16,6 +16,7 @@
  */
 package com.samuelsmuhwezi.trackon.server.api;
 
+<<<<<<< HEAD:src/main/java/com/samuelsmuhwezi/trackon/server/api/BaseObjectResource.java
 import com.samuelsmuhwezi.trackon.server.api.security.ServiceAccountUser;
 import com.samuelsmuhwezi.trackon.server.helper.LogAction;
 import com.samuelsmuhwezi.trackon.server.model.BaseModel;
@@ -30,6 +31,23 @@ import com.samuelsmuhwezi.trackon.server.storage.StorageException;
 import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
 import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
 import com.samuelsmuhwezi.trackon.server.storage.query.Request;
+=======
+import org.traccar.api.security.ServiceAccountUser;
+import org.traccar.helper.LogAction;
+import org.traccar.model.BaseModel;
+import org.traccar.model.Device;
+import org.traccar.model.Group;
+import org.traccar.model.ObjectOperation;
+import org.traccar.model.Permission;
+import org.traccar.model.User;
+import org.traccar.session.ConnectionManager;
+import org.traccar.session.cache.CacheManager;
+import org.traccar.storage.Storage;
+import org.traccar.storage.StorageException;
+import org.traccar.storage.query.Columns;
+import org.traccar.storage.query.Condition;
+import org.traccar.storage.query.Request;
+>>>>>>> 36cbe98c0fe2399525365ea8ab37033cdaafb153:src/main/java/org/traccar/api/BaseObjectResource.java
 
 import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;
@@ -86,6 +104,9 @@ public abstract class BaseObjectResource<T extends BaseModel> extends BaseResour
         }
 
         entity.setId(storage.addObject(entity, new Request(new Columns.Exclude("id"))));
+        if (entity instanceof Device) {
+            cacheManager.invalidateObject(true, Device.class, entity.getId(), ObjectOperation.ADD);
+        }
         actionLogger.create(request, getUserId(), entity);
 
         if (getUserId() != ServiceAccountUser.ID) {

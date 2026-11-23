@@ -16,6 +16,7 @@
  */
 package com.samuelsmuhwezi.trackon.server.api.resource;
 
+<<<<<<< HEAD:src/main/java/com/samuelsmuhwezi/trackon/server/api/resource/AttributeResource.java
 import com.samuelsmuhwezi.trackon.server.api.ExtendedObjectResource;
 import com.samuelsmuhwezi.trackon.server.handler.ComputedAttributesProvider;
 import com.samuelsmuhwezi.trackon.server.model.Attribute;
@@ -25,6 +26,15 @@ import com.samuelsmuhwezi.trackon.server.session.cache.CacheManager;
 import com.samuelsmuhwezi.trackon.server.storage.query.Columns;
 import com.samuelsmuhwezi.trackon.server.storage.query.Condition;
 import com.samuelsmuhwezi.trackon.server.storage.query.Request;
+=======
+import org.traccar.api.ExtendedObjectResource;
+import org.traccar.handler.ComputedAttributesProvider;
+import org.traccar.helper.model.PositionUtil;
+import org.traccar.model.Attribute;
+import org.traccar.model.Device;
+import org.traccar.model.Position;
+import org.traccar.session.cache.CacheManager;
+>>>>>>> 36cbe98c0fe2399525365ea8ab37033cdaafb153:src/main/java/org/traccar/api/resource/AttributeResource.java
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.Consumes;
@@ -60,9 +70,7 @@ public class AttributeResource extends ExtendedObjectResource<Attribute> {
         permissionsService.checkAdmin(getUserId());
         permissionsService.checkPermission(Device.class, getUserId(), deviceId);
 
-        Position position = storage.getObject(Position.class, new Request(
-                new Columns.All(),
-                new Condition.LatestPositions(deviceId)));
+        Position position = PositionUtil.getLatestPosition(storage, deviceId);
 
         return cacheManager.withDevice(position.getDeviceId(), () -> {
             Object result = computedAttributesProvider.compute(entity, position);
