@@ -4,13 +4,21 @@ After=network.target
 
 [Service]
 Type=simple
+User=trackon
+Group=trackon
+EnvironmentFile=/etc/trackon/trackon.env
 WorkingDirectory=/opt/traccar
-ExecStart=/opt/traccar/jre/bin/java -XX:+ExitOnOutOfMemoryError -jar tracker-server.jar conf/traccar.xml
+ExecStart=/usr/bin/java -XX:+ExitOnOutOfMemoryError -jar tracker-server.jar conf/traccar.xml
 SyslogIdentifier=trackon
 SuccessExitStatus=143
 WatchdogSec=600
 Restart=on-failure
 RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=full
+UMask=0027
 
 [Install]
 WantedBy=multi-user.target

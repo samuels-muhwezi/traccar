@@ -19,11 +19,16 @@
 
     <entry key='mail.debug'>true</entry>
 
-    <entry key='database.driver'>org.h2.Driver</entry>
-    <entry key='database.url'>jdbc:h2:./target/database</entry>
+    <!-- <entry key='database.driver'>org.h2.Driver</entry> -->
+    <!-- <entry key='database.url'>jdbc:h2:./target/database</entry> -->
     <entry key='database.changelog'>./schema/changelog-master.xml</entry>
-    <entry key='database.user'>sa</entry>
-    <entry key='database.password' />
+    <!-- <entry key='database.user'>sa</entry>
+    <entry key='database.password' /> -->
+
+    <entry key='database.driver'>com.mysql.cj.jdbc.Driver</entry>
+    <entry key='database.url'>jdbc:mysql://localhost:3306/trackon?serverTimezone=UTC</entry>
+    <entry key='database.user'>trackon</entry>
+    <entry key='database.password'>TrackonImax1234</entry>
 
     <!--<entry key='server.instantAcknowledgement'>true</entry>
     <entry key='server.buffering.threshold'>5000</entry>-->

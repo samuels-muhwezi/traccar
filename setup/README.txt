@@ -1,12 +1,6 @@
-Trackon is an open-source GPS tracking system derived from Traccar.
+TrackOn is an open-source GPS tracking server.
 
-Installation instructions are available on the official website:
+For TrackOn-specific production deployment instructions, see PRODUCTION.md.
 
-Windows - use the Trackon Windows installer
-Linux   - use the included Trackon systemd service
-Docker  - adapt the upstream Traccar container configuration for Trackon
-Other   - see the Trackon Server README
-
-If you have any questions or problems visit support page:
-
-Upstream documentation: https://www.traccar.org/documentation/
+The Linux systemd service uses the existing /opt/traccar package layout and
+expects MySQL credentials in /etc/trackon/trackon.env.

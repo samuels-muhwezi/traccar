@@ -2,11 +2,17 @@
 <!DOCTYPE properties SYSTEM 'http://java.sun.com/dtd/properties.dtd'>
 <properties>
 
-    <!-- Documentation: https://www.traccar.org/configuration-file/ -->
+    <entry key='config.useEnvironmentVariables'>true</entry>
+    <entry key='database.driver'>com.mysql.cj.jdbc.Driver</entry>
 
-    <entry key='database.driver'>org.h2.Driver</entry>
-    <entry key='database.url'>jdbc:h2:./data/database</entry>
-    <entry key='database.user'>sa</entry>
-    <entry key='database.password' />
+    <entry key='web.address'>127.0.0.1</entry>
+    <entry key='web.port'>8082</entry>
+    <entry key='web.path'>./web</entry>
+    <entry key='web.override'>./override</entry>
+    <entry key='web.console'>false</entry>
+    <entry key='web.showStackTraces'>false</entry>
+
+    <entry key='media.path'>./media</entry>
+    <entry key='logger.console'>true</entry>
 
 </properties>
